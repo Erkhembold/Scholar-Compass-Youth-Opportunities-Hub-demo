@@ -97,11 +97,12 @@ export default function SatMathExercisesPage({ initialDomain }) {
   return (
     <ExerciseShell
       title="SAT Math"
+      calculator
       exitHref="#/category/sat"
       exitLabel="SAT"
       directions={
         <>
-          <p>Work out the problem on the left, then choose or enter your answer on the right. Use Notes as a scratchpad. Press Check answer to see the explanation.</p>
+          <p>Work out the problem on the left, then choose or enter your answer on the right. Use the Calculator (Desmos) and Notes as a scratchpad. Press Check answer to see the explanation.</p>
           <p>Want to race a friend instead? <a href={satMathChallengeHref()}>Try SAT Math 1v1</a>.</p>
         </>
       }

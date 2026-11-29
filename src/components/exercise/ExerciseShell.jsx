@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
+import DesmosCalculator from "./DesmosCalculator.jsx";
 import { addHighlight, removeHighlightAt, selectionOffsets, splitSegments } from "../../utils/highlights.js";
 
 // Split-pane practice layout shared by SAT Reading & Writing, SAT Math and
@@ -16,6 +17,9 @@ const IconHighlighter = () => (
 );
 const IconNotes = () => (
   <svg {...icon}><path d="M5 4h14v16H5Z" /><path d="M9 9h6M9 13h6M9 17h3" /></svg>
+);
+const IconCalc = () => (
+  <svg {...icon}><rect x="5" y="3" width="14" height="18" rx="2" /><path d="M8 7h8M8 11h2M12 11h2M16 11h0M8 15h2M12 15h2M16 15h0" /></svg>
 );
 const IconFlag = ({ filled }) => (
   <svg {...icon} width={18} height={18} fill={filled ? "currentColor" : "none"}><path d="M6 21V4h11l-2 4 2 4H6" /></svg>
@@ -108,6 +112,7 @@ export default function ExerciseShell({
   passageText = null, // plain text: can be highlighted
   passageNode = null, // any node: shown as-is, no highlighter
   leftLabel = null,
+  calculator = false, // SAT Math: adds the Desmos calculator button
   children,
 }) {
   const total = questionIds.length;
@@ -128,6 +133,8 @@ export default function ExerciseShell({
   const [highlights, setHighlights] = useState({});
   const [highlighting, setHighlighting] = useState(false);
   const [notesOpen, setNotesOpen] = useState(false);
+  const [calcOpen, setCalcOpen] = useState(false);
+  const [calcMounted, setCalcMounted] = useState(false);
   const [mapOpen, setMapOpen] = useState(false);
 
   // divider: left pane share of the width (desktop only)
@@ -217,6 +224,20 @@ export default function ExerciseShell({
             <IconHighlighter />
             <span>Highlight</span>
           </button>
+          {calculator && (
+            <button
+              type="button"
+              className={`xs-tool${calcOpen ? " is-on" : ""}`}
+              onClick={() => {
+                setCalcMounted(true);
+                setCalcOpen((v) => !v);
+              }}
+              aria-pressed={calcOpen}
+            >
+              <IconCalc />
+              <span>Calculator</span>
+            </button>
+          )}
           <button type="button" className={`xs-tool${notesOpen ? " is-on" : ""}`} onClick={() => setNotesOpen((v) => !v)} aria-pressed={notesOpen}>
             <IconNotes />
             <span>Notes{notes[qid] ? " *" : ""}</span>
@@ -292,6 +313,8 @@ export default function ExerciseShell({
           </aside>
         )}
       </main>
+
+      {calculator && calcMounted && <DesmosCalculator open={calcOpen} onClose={() => setCalcOpen(false)} />}
 
       <footer className="xs-bottom">
         <div className="xs-bottom__side" />

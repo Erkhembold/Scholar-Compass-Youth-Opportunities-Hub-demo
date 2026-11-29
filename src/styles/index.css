@@ -9250,3 +9250,16 @@ a.skill-action:hover { transform: none; box-shadow: none; background: color-mix(
 .news-article__figure { text-align: center; }
 .news-article__figure img { width: auto; max-width: 100%; max-height: 520px; object-fit: contain; margin: 0 auto; }
 .news-article__figure figcaption { text-align: left; }
+
+/* ---- Desmos calculator window (SAT Math) ---- */
+.xs-calc { position: fixed; z-index: 70; flex-direction: column; width: 520px; height: 560px; min-width: 300px; min-height: 360px; max-width: 96vw; max-height: 92dvh; resize: both; overflow: hidden; border: 1px solid var(--xs-line); border-radius: 12px; background: #fff; box-shadow: 0 18px 48px rgba(6, 26, 58, 0.28); }
+.xs-calc__bar { display: flex; align-items: center; gap: 10px; padding: 8px 12px; background: var(--navy-900, #0b1f3f); color: #fff; cursor: grab; user-select: none; touch-action: none; }
+.xs-calc__bar .xs-icon-btn { color: #fff; margin-left: auto; }
+.xs-calc__hint { font-size: .72rem; opacity: .7; }
+.xs-calc__body { position: relative; flex: 1; min-height: 0; background: #fff; }
+.xs-calc__host { position: absolute; inset: 0; }
+.xs-calc__msg { position: absolute; inset: 0; display: grid; place-content: center; gap: 10px; padding: 20px; text-align: center; color: #222; background: #fff; }
+@media (max-width: 760px) {
+  .xs-calc { left: 0 !important; right: 0; top: auto !important; bottom: 0; width: 100% !important; height: 72dvh; max-width: 100vw; border-radius: 14px 14px 0 0; resize: none; }
+  .xs-calc__hint { display: none; }
+}
