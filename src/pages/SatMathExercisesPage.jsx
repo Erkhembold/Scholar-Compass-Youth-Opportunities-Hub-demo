@@ -1,7 +1,7 @@
 import { useMemo, useState } from "react";
 import MathText from "../components/MathText.jsx";
-import ExerciseShell, { XsOption, XsCheck } from "../components/exercise/ExerciseShell.jsx";
-import { SAT_MATH_DOMAINS, SAT_MATH_DIFFICULTIES, SAT_MATH_QUESTIONS, isSatMathAnswerCorrect } from "../data/satMathQuestions.js";
+import ExerciseShell, { XsOption, XsCheck, XsTags } from "../components/exercise/ExerciseShell.jsx";
+import { satMathDomainLabel, SAT_MATH_DOMAINS, SAT_MATH_DIFFICULTIES, SAT_MATH_QUESTIONS, isSatMathAnswerCorrect } from "../data/satMathQuestions.js";
 import { satMathChallengeHref } from "../router.js";
 import { useAuth } from "../context/AuthContext.jsx";
 import { supabase } from "../lib/supabaseClient.js";
@@ -98,6 +98,7 @@ export default function SatMathExercisesPage({ initialDomain }) {
     <ExerciseShell
       title="SAT Math"
       calculator
+      tags={<XsTags difficulty={q.difficulty} category={satMathDomainLabel(q.domain)} skill={q.topic} />}
       exitHref="#/category/sat"
       exitLabel="SAT"
       directions={
@@ -113,9 +114,6 @@ export default function SatMathExercisesPage({ initialDomain }) {
       onIndexChange={setIndex}
       passageNode={
         <div className="xs-stimulus">
-          <p className="xs-meta">
-            {q.topic} - {difficultyLabel(q.difficulty)}
-          </p>
           <MathText text={q.prompt} />
         </div>
       }

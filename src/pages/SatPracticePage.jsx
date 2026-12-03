@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { SAT_CATEGORIES, SAT_QUESTIONS, SAT_DIFFICULTIES } from "../data/satQuestions.js";
 import { useSatProgress } from "../hooks/useSatProgress.js";
-import ExerciseShell, { XsOption, XsCheck } from "../components/exercise/ExerciseShell.jsx";
+import ExerciseShell, { XsOption, XsCheck, XsTags } from "../components/exercise/ExerciseShell.jsx";
 
 const cap = (s) => s[0].toUpperCase() + s.slice(1);
 
@@ -103,7 +103,6 @@ export default function SatPracticePage({ categoryId }) {
   }
 
   const hasPassage = !!q.passage;
-  const meta = [q.difficulty ? cap(q.difficulty) : null, q.skill].filter(Boolean).join(" - ");
 
   return (
     <ExerciseShell
@@ -121,10 +120,10 @@ export default function SatPracticePage({ categoryId }) {
       statuses={statuses}
       index={safeIndex}
       onIndexChange={setIndex}
+      tags={<XsTags difficulty={q.difficulty} category={category.label} skill={q.skill} />}
       passageText={hasPassage ? q.passage : null}
       passageNode={hasPassage ? null : <p className="xs-stimulus">{q.prompt}</p>}
     >
-      {meta && <p className="xs-meta">{meta}</p>}
       {hasPassage && <p className="xs-prompt">{q.prompt}</p>}
       <div className="xs-options" role="radiogroup" aria-label="Answer choices">
         {q.options.map((opt) => (

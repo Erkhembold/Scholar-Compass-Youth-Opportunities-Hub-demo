@@ -2,10 +2,11 @@ import { useProgressData } from "../hooks/useProgressData.js";
 import { satMathExercisesHref } from "../router.js";
 import { SAT_QUESTIONS } from "../data/satQuestions.js";
 import SubjectProgressCard from "./SubjectProgressCard.jsx";
+import { SAT_MATH_QUESTIONS } from "../data/satMathQuestions.js";
 import { IconBookOpen, IconSigma, IconGlobe } from "./icons.jsx";
 
 const SAT_RW_TOTAL = Object.values(SAT_QUESTIONS).reduce((n, qs) => n + qs.length, 0);
-const SAT_MATH_TOTAL = 40; // SAT_MATH_QUESTIONS — see satMathQuestions.js
+const SAT_MATH_TOTAL = SAT_MATH_QUESTIONS.length;
 
 export default function ProgressTracker() {
   const { progress, loading, isSetUp } = useProgressData();

@@ -14,13 +14,19 @@
 // Math is written in LaTeX: $$ ... $$ for display math, \( ... \) for inline.
 // String.raw keeps the backslashes intact.
 
+import { SAT100_MATH } from "./sat100Bank.js";
+
 const r = String.raw;
+
+// Retired from the student-facing list but still resolvable by id (old matches/history).
+// Empty until the owner confirms which legacy questions are obsolete.
+export const RETIRED_SAT_MATH_IDS = new Set([]);
 
 export const SAT_MATH_DOMAINS = [
   { id: "algebra", label: "Algebra", short: "Algebra" },
   { id: "advanced-math", label: "Advanced Math", short: "Advanced Math" },
-  { id: "data-analysis", label: "Problem-Solving & Data Analysis", short: "Data Analysis" },
-  { id: "geometry-trig", label: "Geometry & Trigonometry", short: "Geometry & Trig" },
+  { id: "data-analysis", label: "Problem-Solving and Data Analysis", short: "Problem-Solving and Data Analysis" },
+  { id: "geometry-trig", label: "Geometry and Trigonometry", short: "Geometry and Trigonometry" },
 ];
 
 export const SAT_MATH_DIFFICULTIES = [
@@ -53,7 +59,7 @@ function spr(id, domain, difficulty, topic, prompt, answer, explanation) {
   return { id, domain, difficulty, topic, type: "spr", prompt, options: [], answer, explanation };
 }
 
-export const SAT_MATH_QUESTIONS = [
+const SAT_MATH_LEGACY = [
   // ---------------------------------------------------------------- ALGEBRA
   mc("A01", "algebra", "easy", "Linear Equations",
     r`If $$3x+7=25$$ what is the value of \(x\)?`,
@@ -227,8 +233,24 @@ export const SAT_MATH_QUESTIONS = [
     r`In a 30-60-90 triangle the sides are in the ratio \(1:\sqrt3:2\). The hypotenuse is 14, so the short leg is 7 and the longer leg is \(7\sqrt3\).`),
 ];
 
+// The 50 supplied SAT100 questions (ids M-*): topic = the supplied skill label.
+const SAT_MATH_SAT100 = SAT100_MATH.map((q) => ({
+  id: q.id,
+  domain: q.domain,
+  difficulty: q.difficulty,
+  topic: q.skill,
+  type: "mc",
+  prompt: q.prompt,
+  options: q.options,
+  answer: q.answer,
+  explanation: q.explanation,
+}));
+
+const SAT_MATH_ALL = [...SAT_MATH_LEGACY, ...SAT_MATH_SAT100];
+export const SAT_MATH_QUESTIONS = SAT_MATH_ALL.filter((q) => !RETIRED_SAT_MATH_IDS.has(q.id));
+
 export function getSatMathQuestion(id) {
-  return SAT_MATH_QUESTIONS.find((q) => q.id === id) || null;
+  return SAT_MATH_ALL.find((q) => q.id === id) || null; // includes retired ids
 }
 
 export function satMathDomainLabel(domainId) {

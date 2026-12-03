@@ -7,6 +7,12 @@
 // SAT-style content — not official College Board material.
 
 import { SAT_RW_BANK_V1 } from "./satRwBank.js";
+import { SAT100_RW } from "./sat100Bank.js";
+
+// Questions taken out of the student-facing lists WITHOUT deleting them: they stay
+// resolvable by id (old 1v1 matches, history, progress). Empty until the owner
+// confirms which legacy questions are obsolete (see the retirement report).
+export const RETIRED_SAT_RW_IDS = new Set([]);
 
 export const SAT_CATEGORIES = [
   { id: "craft-and-structure", label: "Craft and Structure" },
@@ -108,11 +114,16 @@ const SAT_QUESTIONS_BASE = {
 
 // Base questions first (ids unchanged, so saved progress and old 1v1
 // matches keep resolving), then the imported bank.
-export const SAT_QUESTIONS = Object.fromEntries(
+// Then the 49 published SAT100 questions (ids RW-*), which carry skill + difficulty.
+const SAT_QUESTIONS_ALL = Object.fromEntries(
   SAT_CATEGORIES.map((c) => [
     c.id,
-    [...SAT_QUESTIONS_BASE[c.id], ...(SAT_RW_BANK_V1[c.id] || [])],
+    [...SAT_QUESTIONS_BASE[c.id], ...(SAT_RW_BANK_V1[c.id] || []), ...(SAT100_RW[c.id] || [])],
   ])
+);
+// Active (student-facing) lists: everything except retired ids.
+export const SAT_QUESTIONS = Object.fromEntries(
+  SAT_CATEGORIES.map((c) => [c.id, SAT_QUESTIONS_ALL[c.id].filter((q) => !RETIRED_SAT_RW_IDS.has(q.id))])
 );
 
 export const SAT_DIFFICULTIES = ["easy", "medium", "hard"];
@@ -128,7 +139,7 @@ export function getAllSatQuestionsFlat() {
 
 export function findSatQuestionById(id) {
   for (const cat of SAT_CATEGORIES) {
-    const found = SAT_QUESTIONS[cat.id].find((q) => q.id === id);
+    const found = SAT_QUESTIONS_ALL[cat.id].find((q) => q.id === id); // includes retired ids
     if (found) return { ...found, category: cat.id };
   }
   return null;

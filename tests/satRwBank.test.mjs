@@ -43,18 +43,18 @@ test("generated module is in sync with the CSV (verbatim content)", () => {
   }
 });
 
-test("no duplicates against the existing 80 or within the bank", () => {
+test("no duplicates against the existing 180 or within the bank", () => {
   const all = SAT_CATEGORIES.flatMap((c) => SAT_QUESTIONS[c.id]);
-  assert.equal(all.length, 180);
-  assert.equal(new Set(all.map((q) => q.id)).size, 180);
-  assert.equal(new Set(all.map((q) => norm(q.passage) + "|" + norm(q.prompt))).size, 180);
+  assert.equal(all.length, 229);
+  assert.equal(new Set(all.map((q) => q.id)).size, 229);
+  assert.equal(new Set(all.map((q) => norm(q.passage) + "|" + norm(q.prompt))).size, 229);
 });
 
 test("existing questions untouched; old and new ids resolve for practice and 1v1", () => {
   assert.equal(findSatQuestionById("CS01").category, "craft-and-structure");
   const n = findSatQuestionById("SC-SAT-RW-050");
   assert.ok(n && n.answer && n.category);
-  assert.equal(getAllSatQuestionsFlat().length, 180);
+  assert.equal(getAllSatQuestionsFlat().length, 229);
   for (const c of SAT_CATEGORIES) assert.equal(SAT_QUESTIONS[c.id].slice(0, 20).every((q) => /^[A-Z]{2}\d\d$/.test(q.id)), true);
 });
 

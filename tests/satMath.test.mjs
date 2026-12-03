@@ -13,11 +13,12 @@ import { computeClock, isPlayerConnected } from "../src/utils/satMathTimer.js";
 const domainIds = SAT_MATH_DOMAINS.map((d) => d.id);
 const difficultyIds = SAT_MATH_DIFFICULTIES.map((d) => d.id);
 
-test("bank has 40 questions, 10 per domain, unique ids", () => {
-  assert.equal(SAT_MATH_QUESTIONS.length, 40);
-  assert.equal(new Set(SAT_MATH_QUESTIONS.map((q) => q.id)).size, 40);
+test("bank has 90 questions (40 legacy + 50 SAT100), unique ids, every domain populated", () => {
+  assert.equal(SAT_MATH_QUESTIONS.length, 90);
+  assert.equal(new Set(SAT_MATH_QUESTIONS.map((q) => q.id)).size, 90);
+  const counts = { algebra: 23, "advanced-math": 23, "data-analysis": 22, "geometry-trig": 22 };
   for (const d of domainIds) {
-    assert.equal(SAT_MATH_QUESTIONS.filter((q) => q.domain === d).length, 10, d);
+    assert.equal(SAT_MATH_QUESTIONS.filter((q) => q.domain === d).length, counts[d], d);
   }
 });
 

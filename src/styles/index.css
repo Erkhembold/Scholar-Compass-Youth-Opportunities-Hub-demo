@@ -9263,3 +9263,15 @@ a.skill-action:hover { transform: none; box-shadow: none; background: color-mix(
   .xs-calc { left: 0 !important; right: 0; top: auto !important; bottom: 0; width: 100% !important; height: 72dvh; max-width: 100vw; border-radius: 14px 14px 0 0; resize: none; }
   .xs-calc__hint { display: none; }
 }
+
+/* ---- exercise header chips: difficulty + category ---- */
+.xs-tags { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; min-width: 0; }
+.xs-diff { padding: 3px 9px; border-radius: 6px; font-size: .72rem; font-weight: 800; letter-spacing: .08em; border: 1px solid currentColor; }
+.xs-diff--easy { color: #1b7f4b; background: color-mix(in srgb, #1b7f4b 10%, transparent); }
+.xs-diff--medium { color: #9a6a00; background: color-mix(in srgb, #c98a00 12%, transparent); }
+.xs-diff--hard { color: #b42333; background: color-mix(in srgb, #d62839 10%, transparent); }
+.xs-diff--unrated { color: var(--ink-soft); background: transparent; border-style: dashed; }
+[data-theme="dark"] .xs-diff--easy { color: #5be39a; } [data-theme="dark"] .xs-diff--medium { color: #ffd23f; } [data-theme="dark"] .xs-diff--hard { color: #ff7b88; }
+.xs-cat { padding: 3px 9px; border-radius: 6px; font-size: .74rem; font-weight: 700; background: color-mix(in srgb, var(--blue-500) 12%, transparent); color: var(--blue-text, var(--ink)); }
+.xs-skill { font-size: .74rem; color: var(--ink-soft); }
+@media (max-width: 760px) { .xs-qhead { flex-wrap: wrap; row-gap: 8px; } .xs-tags { order: 3; width: 100%; } }

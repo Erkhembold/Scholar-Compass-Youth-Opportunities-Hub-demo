@@ -1,3 +1,4 @@
+import { difficultyChipLabel } from "../../utils/difficultyLabel.js";
 import { useCallback, useEffect, useRef, useState } from "react";
 import DesmosCalculator from "./DesmosCalculator.jsx";
 import { addHighlight, removeHighlightAt, selectionOffsets, splitSegments } from "../../utils/highlights.js";
@@ -112,6 +113,7 @@ export default function ExerciseShell({
   passageText = null, // plain text: can be highlighted
   passageNode = null, // any node: shown as-is, no highlighter
   leftLabel = null,
+  tags = null, // difficulty / category chips shown in the question header
   calculator = false, // SAT Math: adds the Desmos calculator button
   children,
 }) {
@@ -288,6 +290,7 @@ export default function ExerciseShell({
         <section className="xs-right" aria-label="Question">
           <div className="xs-qhead">
             <span className="xs-qhead__num" aria-label={`Question ${index + 1}`}>{index + 1}</span>
+            {tags}
             <button type="button" className={`xs-flag${isFlagged ? " is-on" : ""}`} onClick={toggleFlag} aria-pressed={isFlagged}>
               <IconFlag filled={isFlagged} /> Mark for Review
             </button>
@@ -400,5 +403,19 @@ export function XsCheck({ checked, canCheck, onCheck, correct, verdict, children
         </div>
       )}
     </>
+  );
+}
+
+// Difficulty + category chips for the top of an exercise. The difficulty text is read
+// straight from the question's own `difficulty` field; anything else shows UNRATED.
+export { difficultyChipLabel };
+export function XsTags({ difficulty, category, skill }) {
+  const label = difficultyChipLabel(difficulty);
+  return (
+    <div className="xs-tags" data-testid="exercise-tags">
+      <span className={`xs-diff xs-diff--${label.toLowerCase()}`} data-testid="difficulty-label">{label}</span>
+      {category && <span className="xs-cat" data-testid="category-label">{category}</span>}
+      {skill && <span className="xs-skill">{skill}</span>}
+    </div>
   );
 }

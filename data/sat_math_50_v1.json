@@ -1,0 +1,868 @@
+{
+  "title": "Scholar Compass — 50 Original Digital SAT Math Exercises",
+  "description": "Original SAT-style practice questions; not official College Board questions. Difficulty labels are editorial estimates.",
+  "total_questions": 50,
+  "category_counts": {
+    "Algebra": 13,
+    "Advanced Math": 13,
+    "Problem-Solving and Data Analysis": 12,
+    "Geometry and Trigonometry": 12
+  },
+  "difficulty_counts": {
+    "Easy": 12,
+    "Medium": 22,
+    "Hard": 16
+  },
+  "questions": [
+    {
+      "id": "M-ALG-001",
+      "section": "Math",
+      "category": "Algebra",
+      "skill": "Linear equations in one variable",
+      "difficulty": "Easy",
+      "passage": null,
+      "question": "A water tank contains 18 liters of water. Water is added at a constant rate of 4 liters per minute. Which equation gives the number of minutes, t, required for the tank to contain 50 liters?",
+      "answer_choices": {
+        "A": "18t + 4 = 50",
+        "B": "4t + 18 = 50",
+        "C": "4(t + 18) = 50",
+        "D": "18t − 4 = 50"
+      },
+      "correct_answer": "B",
+      "explanation": "The tank starts with 18 liters and gains 4 liters each minute, so its volume is 18 + 4t. Set this equal to 50."
+    },
+    {
+      "id": "M-ALG-002",
+      "section": "Math",
+      "category": "Algebra",
+      "skill": "Systems of linear equations",
+      "difficulty": "Medium",
+      "passage": null,
+      "question": "A school sells adult tickets for $8 and student tickets for $5. It sells 120 tickets and collects $780. How many adult tickets were sold?",
+      "answer_choices": {
+        "A": "40",
+        "B": "50",
+        "C": "60",
+        "D": "70"
+      },
+      "correct_answer": "C",
+      "explanation": "Let a be adult tickets and s student tickets. a+s=120 and 8a+5s=780. Substitute s=120−a: 8a+600−5a=780, so 3a=180 and a=60."
+    },
+    {
+      "id": "M-ALG-003",
+      "section": "Math",
+      "category": "Algebra",
+      "skill": "Linear functions",
+      "difficulty": "Medium",
+      "passage": null,
+      "question": "A phone plan charges a fixed monthly fee of $12 plus $0.08 per text message. Which function gives the monthly cost C, in dollars, for t text messages?",
+      "answer_choices": {
+        "A": "C(t)=12t+0.08",
+        "B": "C(t)=0.08t+12",
+        "C": "C(t)=12(t+0.08)",
+        "D": "C(t)=0.08(t+12)"
+      },
+      "correct_answer": "B",
+      "explanation": "The fixed fee is the y-intercept, 12, and the cost per text is the slope, 0.08."
+    },
+    {
+      "id": "M-ALG-004",
+      "section": "Math",
+      "category": "Algebra",
+      "skill": "Linear inequalities",
+      "difficulty": "Hard",
+      "passage": null,
+      "question": "A laboratory has at most 240 minutes available for two tests. Test A takes 18 minutes and test B takes 12 minutes. If at least 4 test A trials must be run, which inequality represents the possible number x of A trials and y of B trials?",
+      "answer_choices": {
+        "A": "18x+12y≤240 and x≥4",
+        "B": "18x+12y≥240 and x≤4",
+        "C": "12x+18y≤240 and y≥4",
+        "D": "18x+12y=240 and x=4"
+      },
+      "correct_answer": "A",
+      "explanation": "The total time cannot exceed 240, giving 18x+12y≤240. At least four A trials means x≥4."
+    },
+    {
+      "id": "M-ALG-005",
+      "section": "Math",
+      "category": "Algebra",
+      "skill": "Systems of linear equations",
+      "difficulty": "Easy",
+      "passage": null,
+      "question": "If 3x + 7 = 28, what is the value of x?",
+      "answer_choices": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "8"
+      },
+      "correct_answer": "C",
+      "explanation": "Subtract 7 from both sides: 3x=21. Divide by 3 to get x=7."
+    },
+    {
+      "id": "M-ALG-006",
+      "section": "Math",
+      "category": "Algebra",
+      "skill": "Linear functions",
+      "difficulty": "Hard",
+      "passage": null,
+      "question": "A linear function f satisfies f(4)=19 and f(10)=43. What is f(0)?",
+      "answer_choices": {
+        "A": "1",
+        "B": "3",
+        "C": "5",
+        "D": "7"
+      },
+      "correct_answer": "B",
+      "explanation": "The slope is (43−19)/(10−4)=4. Using f(x)=4x+b and f(4)=19 gives 16+b=19, so b=3."
+    },
+    {
+      "id": "M-ALG-007",
+      "section": "Math",
+      "category": "Algebra",
+      "skill": "Linear equations in one variable",
+      "difficulty": "Medium",
+      "passage": null,
+      "question": "A concert venue sold 350 tickets. Balcony tickets cost $18 and floor tickets cost $30. If total revenue was $8,100, how many floor tickets were sold?",
+      "answer_choices": {
+        "A": "125",
+        "B": "150",
+        "C": "175",
+        "D": "200"
+      },
+      "correct_answer": "B",
+      "explanation": "Let f be floor tickets. Then 30f+18(350−f)=8100. This gives 12f=1800, so f=150."
+    },
+    {
+      "id": "M-ALG-008",
+      "section": "Math",
+      "category": "Algebra",
+      "skill": "Linear inequalities",
+      "difficulty": "Medium",
+      "passage": null,
+      "question": "A student needs at least 85 points on a project. The first three components contribute 22, 18, and 25 points. What is the minimum number of points the student must earn on the final component?",
+      "answer_choices": {
+        "A": "18",
+        "B": "19",
+        "C": "20",
+        "D": "21"
+      },
+      "correct_answer": "C",
+      "explanation": "The first three components total 65 points. At least 85 are needed, so the final component must contribute at least 20."
+    },
+    {
+      "id": "M-ALG-009",
+      "section": "Math",
+      "category": "Algebra",
+      "skill": "Linear functions",
+      "difficulty": "Easy",
+      "passage": null,
+      "question": "A line has slope 3 and y-intercept −2. Which equation represents the line?",
+      "answer_choices": {
+        "A": "y=−2x+3",
+        "B": "y=3x−2",
+        "C": "y=3x+2",
+        "D": "y=−3x−2"
+      },
+      "correct_answer": "B",
+      "explanation": "Slope-intercept form is y=mx+b. With m=3 and b=−2, the equation is y=3x−2."
+    },
+    {
+      "id": "M-ALG-010",
+      "section": "Math",
+      "category": "Algebra",
+      "skill": "Systems of linear equations",
+      "difficulty": "Hard",
+      "passage": null,
+      "question": "At a fundraiser, 2 notebooks and 3 pens cost $13. One notebook and 2 pens cost $8. What is the price of one notebook?",
+      "answer_choices": {
+        "A": "$2",
+        "B": "$3",
+        "C": "$4",
+        "D": "$5"
+      },
+      "correct_answer": "A",
+      "explanation": "Let n and p be prices. 2n+3p=13 and n+2p=8. Doubling the second equation gives 2n+4p=16. Subtracting the first gives p=3; then n+6=8, so n=2."
+    },
+    {
+      "id": "M-ALG-011",
+      "section": "Math",
+      "category": "Algebra",
+      "skill": "Linear equations in one variable",
+      "difficulty": "Medium",
+      "passage": null,
+      "question": "A 36-meter rope is cut into two pieces. One piece is 6 meters longer than the other. What is the length, in meters, of the longer piece?",
+      "answer_choices": {
+        "A": "15",
+        "B": "18",
+        "C": "21",
+        "D": "24"
+      },
+      "correct_answer": "C",
+      "explanation": "Let the shorter piece be x. Then x+(x+6)=36, so 2x=30 and x=15. The longer piece is 21."
+    },
+    {
+      "id": "M-ALG-012",
+      "section": "Math",
+      "category": "Algebra",
+      "skill": "Linear functions",
+      "difficulty": "Medium",
+      "passage": null,
+      "question": "A taxi fare is modeled by F(d)=2.5d+4. Which statement best interprets the number 4?",
+      "answer_choices": {
+        "A": "The taxi travels 4 kilometers per hour.",
+        "B": "The fare increases by $4 per kilometer.",
+        "C": "The initial fare is $4.",
+        "D": "The fare is $4 after 2.5 kilometers."
+      },
+      "correct_answer": "C",
+      "explanation": "In F(d)=2.5d+4, the constant term is the fare when d=0, so it represents the initial charge."
+    },
+    {
+      "id": "M-ALG-013",
+      "section": "Math",
+      "category": "Algebra",
+      "skill": "Systems of linear equations",
+      "difficulty": "Hard",
+      "passage": null,
+      "question": "The graphs of y=2x+5 and y=kx−7 intersect at exactly one point. Which condition must be true?",
+      "answer_choices": {
+        "A": "k=2",
+        "B": "k≠2",
+        "C": "k=−2",
+        "D": "k=0"
+      },
+      "correct_answer": "B",
+      "explanation": "Two nonparallel lines intersect once. Their slopes must differ, so k cannot equal 2."
+    },
+    {
+      "id": "M-AM-001",
+      "section": "Math",
+      "category": "Advanced Math",
+      "skill": "Quadratic equations",
+      "difficulty": "Easy",
+      "passage": null,
+      "question": "What are the solutions to x²−9=0?",
+      "answer_choices": {
+        "A": "x=−9 and x=9",
+        "B": "x=−3 and x=3",
+        "C": "x=0 and x=9",
+        "D": "x=3 only"
+      },
+      "correct_answer": "B",
+      "explanation": "Factor x²−9 as (x−3)(x+3)=0, giving x=3 or x=−3."
+    },
+    {
+      "id": "M-AM-002",
+      "section": "Math",
+      "category": "Advanced Math",
+      "skill": "Quadratic functions",
+      "difficulty": "Medium",
+      "passage": null,
+      "question": "The function f(x)=−2(x−3)²+18 models the height, in meters, of an object after x seconds. What is the maximum height?",
+      "answer_choices": {
+        "A": "3",
+        "B": "9",
+        "C": "18",
+        "D": "21"
+      },
+      "correct_answer": "C",
+      "explanation": "The function is in vertex form. Its vertex is (3,18), and because the coefficient is negative, the parabola opens downward. The maximum is 18."
+    },
+    {
+      "id": "M-AM-003",
+      "section": "Math",
+      "category": "Advanced Math",
+      "skill": "Equivalent expressions",
+      "difficulty": "Medium",
+      "passage": null,
+      "question": "Which expression is equivalent to (x²−16)/(x−4), for x≠4?",
+      "answer_choices": {
+        "A": "x−4",
+        "B": "x+4",
+        "C": "x²+4",
+        "D": "x+16"
+      },
+      "correct_answer": "B",
+      "explanation": "Factor the numerator: (x−4)(x+4). Cancel x−4, valid because x≠4, leaving x+4."
+    },
+    {
+      "id": "M-AM-004",
+      "section": "Math",
+      "category": "Advanced Math",
+      "skill": "Exponential functions",
+      "difficulty": "Hard",
+      "passage": null,
+      "question": "A population is modeled by P(t)=600(1.08)^t, where t is measured in years. Which statement best describes the model?",
+      "answer_choices": {
+        "A": "The population increases by 8 individuals each year.",
+        "B": "The population increases by 8% each year.",
+        "C": "The population starts at 8 and increases by 600 each year.",
+        "D": "The population decreases by 8% each year."
+      },
+      "correct_answer": "B",
+      "explanation": "The factor 1.08 represents multiplying by 1.08 each year, an 8% annual increase."
+    },
+    {
+      "id": "M-AM-005",
+      "section": "Math",
+      "category": "Advanced Math",
+      "skill": "Polynomial expressions",
+      "difficulty": "Easy",
+      "passage": null,
+      "question": "Which expression is equivalent to (x+5)(x−2)?",
+      "answer_choices": {
+        "A": "x²+3x−10",
+        "B": "x²−3x−10",
+        "C": "x²+7x−10",
+        "D": "x²+3x+10"
+      },
+      "correct_answer": "A",
+      "explanation": "Multiply: x²−2x+5x−10=x²+3x−10."
+    },
+    {
+      "id": "M-AM-006",
+      "section": "Math",
+      "category": "Advanced Math",
+      "skill": "Quadratic equations",
+      "difficulty": "Medium",
+      "passage": null,
+      "question": "For which value of x does x²−6x+5=0 have the smaller solution?",
+      "answer_choices": {
+        "A": "1",
+        "B": "3",
+        "C": "5",
+        "D": "6"
+      },
+      "correct_answer": "A",
+      "explanation": "Factor x²−6x+5=(x−1)(x−5), so the solutions are 1 and 5. The smaller is 1."
+    },
+    {
+      "id": "M-AM-007",
+      "section": "Math",
+      "category": "Advanced Math",
+      "skill": "Equivalent expressions",
+      "difficulty": "Hard",
+      "passage": null,
+      "question": "If x²−5x+6=0, what is the value of (x−2)²+(x−3)²?",
+      "answer_choices": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "5"
+      },
+      "correct_answer": "B",
+      "explanation": "The equation factors as (x−2)(x−3)=0, so x is 2 or 3. At either value, one squared term is 0 and the other is 1; the expression equals 1."
+    },
+    {
+      "id": "M-AM-008",
+      "section": "Math",
+      "category": "Advanced Math",
+      "skill": "Exponential functions",
+      "difficulty": "Medium",
+      "passage": null,
+      "question": "A substance has an initial mass of 80 grams and loses 25% of its mass every hour. Which expression gives its mass after t hours?",
+      "answer_choices": {
+        "A": "80(0.25)^t",
+        "B": "80(0.75)^t",
+        "C": "80(1.25)^t",
+        "D": "80−25t"
+      },
+      "correct_answer": "B",
+      "explanation": "Losing 25% means retaining 75% each hour, so the multiplier is 0.75."
+    },
+    {
+      "id": "M-AM-009",
+      "section": "Math",
+      "category": "Advanced Math",
+      "skill": "Quadratic functions",
+      "difficulty": "Hard",
+      "passage": null,
+      "question": "A quadratic function has zeros at x=−2 and x=6 and passes through (0,−24). Which equation represents the function?",
+      "answer_choices": {
+        "A": "y=2(x+2)(x−6)",
+        "B": "y=−2(x+2)(x−6)",
+        "C": "y=2(x−2)(x+6)",
+        "D": "y=−2(x−2)(x+6)"
+      },
+      "correct_answer": "A",
+      "explanation": "The zeros give y=a(x+2)(x−6). Using (0,−24): −12a=−24, so a=2."
+    },
+    {
+      "id": "M-AM-010",
+      "section": "Math",
+      "category": "Advanced Math",
+      "skill": "Polynomial expressions",
+      "difficulty": "Medium",
+      "passage": null,
+      "question": "If (x+4) is a factor of x²+bx−12, what is the value of b?",
+      "answer_choices": {
+        "A": "−7",
+        "B": "−4",
+        "C": "−1",
+        "D": "1"
+      },
+      "correct_answer": "D",
+      "explanation": "By the factor theorem, substitute x=−4: 16−4b−12=0, so 4−4b=0 and b=1."
+    },
+    {
+      "id": "M-AM-011",
+      "section": "Math",
+      "category": "Advanced Math",
+      "skill": "Rational and radical equations",
+      "difficulty": "Medium",
+      "passage": null,
+      "question": "If √(x+5)=4, what is the value of x?",
+      "answer_choices": {
+        "A": "9",
+        "B": "11",
+        "C": "16",
+        "D": "21"
+      },
+      "correct_answer": "B",
+      "explanation": "Square both sides: x+5=16, so x=11. This satisfies the original equation."
+    },
+    {
+      "id": "M-AM-012",
+      "section": "Math",
+      "category": "Advanced Math",
+      "skill": "Quadratic equations",
+      "difficulty": "Easy",
+      "passage": null,
+      "question": "Which expression is the factorization of x²+7x+12?",
+      "answer_choices": {
+        "A": "(x+3)(x+4)",
+        "B": "(x−3)(x−4)",
+        "C": "(x+2)(x+6)",
+        "D": "(x−2)(x−6)"
+      },
+      "correct_answer": "A",
+      "explanation": "The numbers 3 and 4 multiply to 12 and add to 7."
+    },
+    {
+      "id": "M-AM-013",
+      "section": "Math",
+      "category": "Advanced Math",
+      "skill": "Exponential functions",
+      "difficulty": "Hard",
+      "passage": null,
+      "question": "The value of an investment is multiplied by 1.04 each year. If its initial value is V, which expression represents its value after 5 years?",
+      "answer_choices": {
+        "A": "V+0.20",
+        "B": "V(1.04)^5",
+        "C": "V(5.04)",
+        "D": "V(0.96)^5"
+      },
+      "correct_answer": "B",
+      "explanation": "A 4% annual increase compounds, so multiply the initial value by 1.04 five times."
+    },
+    {
+      "id": "M-DA-001",
+      "section": "Math",
+      "category": "Problem-Solving and Data Analysis",
+      "skill": "Ratios, rates, and proportions",
+      "difficulty": "Easy",
+      "passage": null,
+      "question": "A recipe uses 3 cups of flour for every 2 cups of water. How many cups of flour are needed for 8 cups of water if the ratio remains constant?",
+      "answer_choices": {
+        "A": "9",
+        "B": "10",
+        "C": "12",
+        "D": "14"
+      },
+      "correct_answer": "C",
+      "explanation": "The flour-to-water ratio is 3:2. Multiplying both parts by 4 gives 12 cups of flour for 8 cups of water."
+    },
+    {
+      "id": "M-DA-002",
+      "section": "Math",
+      "category": "Problem-Solving and Data Analysis",
+      "skill": "Percentages",
+      "difficulty": "Medium",
+      "passage": null,
+      "question": "A jacket originally costs $80. Its price is reduced by 15%. What is the sale price?",
+      "answer_choices": {
+        "A": "$12",
+        "B": "$65",
+        "C": "$68",
+        "D": "$72"
+      },
+      "correct_answer": "C",
+      "explanation": "A 15% discount is 0.15×80=$12. Subtracting gives $80−$12=$68."
+    },
+    {
+      "id": "M-DA-003",
+      "section": "Math",
+      "category": "Problem-Solving and Data Analysis",
+      "skill": "Statistics",
+      "difficulty": "Medium",
+      "passage": null,
+      "question": "The mean of five numbers is 14. Four of the numbers are 9, 12, 15, and 18. What is the fifth number?",
+      "answer_choices": {
+        "A": "12",
+        "B": "14",
+        "C": "16",
+        "D": "18"
+      },
+      "correct_answer": "C",
+      "explanation": "The total of five numbers is 5×14=70. The four known values sum to 54, so the fifth number is 16."
+    },
+    {
+      "id": "M-DA-004",
+      "section": "Math",
+      "category": "Problem-Solving and Data Analysis",
+      "skill": "Probability",
+      "difficulty": "Hard",
+      "passage": null,
+      "question": "A box contains 5 red, 3 blue, and 2 green cards. One card is selected at random, returned, and then a second card is selected. What is the probability that both cards are blue?",
+      "answer_choices": {
+        "A": "3/10",
+        "B": "9/100",
+        "C": "3/20",
+        "D": "1/10"
+      },
+      "correct_answer": "B",
+      "explanation": "The probability of blue on each independent draw is 3/10. Thus (3/10)(3/10)=9/100."
+    },
+    {
+      "id": "M-DA-005",
+      "section": "Math",
+      "category": "Problem-Solving and Data Analysis",
+      "skill": "Ratios, rates, and proportions",
+      "difficulty": "Medium",
+      "passage": null,
+      "question": "A cyclist travels 42 kilometers in 1.5 hours at a constant speed. What is the cyclist’s speed, in kilometers per hour?",
+      "answer_choices": {
+        "A": "24",
+        "B": "26",
+        "C": "28",
+        "D": "30"
+      },
+      "correct_answer": "C",
+      "explanation": "Speed equals distance divided by time: 42÷1.5=28 kilometers per hour."
+    },
+    {
+      "id": "M-DA-006",
+      "section": "Math",
+      "category": "Problem-Solving and Data Analysis",
+      "skill": "Percentages",
+      "difficulty": "Easy",
+      "passage": null,
+      "question": "A town’s population increased from 20,000 to 22,000. What was the percent increase?",
+      "answer_choices": {
+        "A": "5%",
+        "B": "10%",
+        "C": "12%",
+        "D": "20%"
+      },
+      "correct_answer": "B",
+      "explanation": "The increase is 2,000. Divide by the original 20,000: 2,000/20,000=0.10=10%."
+    },
+    {
+      "id": "M-DA-007",
+      "section": "Math",
+      "category": "Problem-Solving and Data Analysis",
+      "skill": "Statistics",
+      "difficulty": "Hard",
+      "passage": null,
+      "question": "A data set has a mean of 12. If each value in the data set is increased by 5, what is the new mean?",
+      "answer_choices": {
+        "A": "12",
+        "B": "15",
+        "C": "17",
+        "D": "60"
+      },
+      "correct_answer": "C",
+      "explanation": "Adding 5 to every value increases the mean by 5, so the new mean is 17."
+    },
+    {
+      "id": "M-DA-008",
+      "section": "Math",
+      "category": "Problem-Solving and Data Analysis",
+      "skill": "Probability",
+      "difficulty": "Medium",
+      "passage": null,
+      "question": "A fair six-sided number cube is rolled once. What is the probability of rolling a number greater than 4?",
+      "answer_choices": {
+        "A": "1/6",
+        "B": "1/3",
+        "C": "1/2",
+        "D": "2/3"
+      },
+      "correct_answer": "B",
+      "explanation": "The favorable outcomes are 5 and 6, so the probability is 2/6=1/3."
+    },
+    {
+      "id": "M-DA-009",
+      "section": "Math",
+      "category": "Problem-Solving and Data Analysis",
+      "skill": "Ratios, rates, and proportions",
+      "difficulty": "Hard",
+      "passage": null,
+      "question": "A printer produces 180 pages in 6 minutes. At the same constant rate, how many minutes will it take to produce 525 pages?",
+      "answer_choices": {
+        "A": "15",
+        "B": "16.5",
+        "C": "17.5",
+        "D": "18"
+      },
+      "correct_answer": "C",
+      "explanation": "The rate is 180/6=30 pages per minute. The time for 525 pages is 525/30=17.5 minutes."
+    },
+    {
+      "id": "M-DA-010",
+      "section": "Math",
+      "category": "Problem-Solving and Data Analysis",
+      "skill": "Percentages",
+      "difficulty": "Medium",
+      "passage": null,
+      "question": "A quantity is increased by 20% and then decreased by 20%. What is the overall effect compared with the original quantity?",
+      "answer_choices": {
+        "A": "It returns to the original value.",
+        "B": "It is 4% greater.",
+        "C": "It is 4% less.",
+        "D": "It is 20% less."
+      },
+      "correct_answer": "C",
+      "explanation": "Multiplying by 1.20 and then 0.80 gives 0.96, so the final value is 4% less than the original."
+    },
+    {
+      "id": "M-DA-011",
+      "section": "Math",
+      "category": "Problem-Solving and Data Analysis",
+      "skill": "Statistics",
+      "difficulty": "Easy",
+      "passage": null,
+      "question": "The values 4, 7, 7, 9, and 13 form a data set. What is the median?",
+      "answer_choices": {
+        "A": "7",
+        "B": "8",
+        "C": "9",
+        "D": "13"
+      },
+      "correct_answer": "A",
+      "explanation": "The values are already in order. The middle, third value is 7."
+    },
+    {
+      "id": "M-DA-012",
+      "section": "Math",
+      "category": "Problem-Solving and Data Analysis",
+      "skill": "Probability",
+      "difficulty": "Hard",
+      "passage": null,
+      "question": "A bag contains 4 white and 6 black tiles. Two tiles are drawn without replacement. What is the probability that both are white?",
+      "answer_choices": {
+        "A": "2/15",
+        "B": "4/25",
+        "C": "1/5",
+        "D": "4/45"
+      },
+      "correct_answer": "A",
+      "explanation": "The probability is (4/10)(3/9)=12/90=2/15."
+    },
+    {
+      "id": "M-GT-001",
+      "section": "Math",
+      "category": "Geometry and Trigonometry",
+      "skill": "Area and volume",
+      "difficulty": "Easy",
+      "passage": null,
+      "question": "A rectangle has a length of 12 centimeters and a width of 7 centimeters. What is its area, in square centimeters?",
+      "answer_choices": {
+        "A": "19",
+        "B": "38",
+        "C": "84",
+        "D": "168"
+      },
+      "correct_answer": "C",
+      "explanation": "Area of a rectangle is length times width: 12×7=84."
+    },
+    {
+      "id": "M-GT-002",
+      "section": "Math",
+      "category": "Geometry and Trigonometry",
+      "skill": "Right triangles and trigonometry",
+      "difficulty": "Medium",
+      "passage": null,
+      "question": "A right triangle has legs of lengths 6 and 8. What is the length of its hypotenuse?",
+      "answer_choices": {
+        "A": "9",
+        "B": "10",
+        "C": "12",
+        "D": "14"
+      },
+      "correct_answer": "B",
+      "explanation": "By the Pythagorean theorem, c²=6²+8²=36+64=100, so c=10."
+    },
+    {
+      "id": "M-GT-003",
+      "section": "Math",
+      "category": "Geometry and Trigonometry",
+      "skill": "Circles",
+      "difficulty": "Hard",
+      "passage": null,
+      "question": "A circle has circumference 18π. What is its area?",
+      "answer_choices": {
+        "A": "18π",
+        "B": "36π",
+        "C": "81π",
+        "D": "162π"
+      },
+      "correct_answer": "C",
+      "explanation": "C=2πr=18π, so r=9. Area=πr²=81π."
+    },
+    {
+      "id": "M-GT-004",
+      "section": "Math",
+      "category": "Geometry and Trigonometry",
+      "skill": "Lines, angles, and triangles",
+      "difficulty": "Medium",
+      "passage": null,
+      "question": "Two angles of a triangle measure 48° and 67°. What is the measure of the third angle?",
+      "answer_choices": {
+        "A": "55°",
+        "B": "65°",
+        "C": "75°",
+        "D": "85°"
+      },
+      "correct_answer": "B",
+      "explanation": "Triangle angles sum to 180°. The third angle is 180−48−67=65°."
+    },
+    {
+      "id": "M-GT-005",
+      "section": "Math",
+      "category": "Geometry and Trigonometry",
+      "skill": "Area and volume",
+      "difficulty": "Hard",
+      "passage": null,
+      "question": "A cylinder has radius 3 centimeters and height 10 centimeters. What is its volume?",
+      "answer_choices": {
+        "A": "30π cm³",
+        "B": "60π cm³",
+        "C": "90π cm³",
+        "D": "180π cm³"
+      },
+      "correct_answer": "C",
+      "explanation": "The volume is πr²h=π(3²)(10)=90π cubic centimeters."
+    },
+    {
+      "id": "M-GT-006",
+      "section": "Math",
+      "category": "Geometry and Trigonometry",
+      "skill": "Right triangles and trigonometry",
+      "difficulty": "Easy",
+      "passage": null,
+      "question": "In a right triangle, the side opposite angle θ is 5 and the hypotenuse is 13. What is sin θ?",
+      "answer_choices": {
+        "A": "5/13",
+        "B": "12/13",
+        "C": "5/12",
+        "D": "13/5"
+      },
+      "correct_answer": "A",
+      "explanation": "Sine is opposite divided by hypotenuse, so sin θ=5/13."
+    },
+    {
+      "id": "M-GT-007",
+      "section": "Math",
+      "category": "Geometry and Trigonometry",
+      "skill": "Lines, angles, and triangles",
+      "difficulty": "Hard",
+      "passage": null,
+      "question": "In an isosceles triangle, the vertex angle measures 38°. What is the measure of each base angle?",
+      "answer_choices": {
+        "A": "61°",
+        "B": "71°",
+        "C": "76°",
+        "D": "142°"
+      },
+      "correct_answer": "B",
+      "explanation": "The two base angles are equal and sum to 180−38=142°. Each is 71°."
+    },
+    {
+      "id": "M-GT-008",
+      "section": "Math",
+      "category": "Geometry and Trigonometry",
+      "skill": "Circles",
+      "difficulty": "Medium",
+      "passage": null,
+      "question": "A circle has radius 5. What is the length of an arc that measures 72°?",
+      "answer_choices": {
+        "A": "π",
+        "B": "2π",
+        "C": "5π",
+        "D": "10π"
+      },
+      "correct_answer": "B",
+      "explanation": "The arc is 72/360=1/5 of the circumference. Circumference is 10π, so the arc length is 2π."
+    },
+    {
+      "id": "M-GT-009",
+      "section": "Math",
+      "category": "Geometry and Trigonometry",
+      "skill": "Area and volume",
+      "difficulty": "Medium",
+      "passage": null,
+      "question": "A rectangular prism measures 4 cm by 5 cm by 9 cm. What is its volume?",
+      "answer_choices": {
+        "A": "18 cm³",
+        "B": "45 cm³",
+        "C": "90 cm³",
+        "D": "180 cm³"
+      },
+      "correct_answer": "D",
+      "explanation": "Volume is length×width×height=4×5×9=180 cubic centimeters."
+    },
+    {
+      "id": "M-GT-010",
+      "section": "Math",
+      "category": "Geometry and Trigonometry",
+      "skill": "Right triangles and trigonometry",
+      "difficulty": "Hard",
+      "passage": null,
+      "question": "In a right triangle, tan θ=3/4 for an acute angle θ. What is sin θ?",
+      "answer_choices": {
+        "A": "3/5",
+        "B": "4/5",
+        "C": "3/4",
+        "D": "4/3"
+      },
+      "correct_answer": "A",
+      "explanation": "If opposite:adjacent=3:4, the hypotenuse is 5 by the 3-4-5 relationship. Therefore sin θ=opposite/hypotenuse=3/5."
+    },
+    {
+      "id": "M-GT-011",
+      "section": "Math",
+      "category": "Geometry and Trigonometry",
+      "skill": "Lines, angles, and triangles",
+      "difficulty": "Easy",
+      "passage": null,
+      "question": "A pair of vertical angles has one angle measuring 124°. What is the measure of the other angle?",
+      "answer_choices": {
+        "A": "56°",
+        "B": "62°",
+        "C": "124°",
+        "D": "248°"
+      },
+      "correct_answer": "C",
+      "explanation": "Vertical angles are congruent, so the opposite angle also measures 124°."
+    },
+    {
+      "id": "M-GT-012",
+      "section": "Math",
+      "category": "Geometry and Trigonometry",
+      "skill": "Circles",
+      "difficulty": "Medium",
+      "passage": null,
+      "question": "A circle’s diameter is 14 centimeters. What is its area?",
+      "answer_choices": {
+        "A": "14π cm²",
+        "B": "28π cm²",
+        "C": "49π cm²",
+        "D": "196π cm²"
+      },
+      "correct_answer": "C",
+      "explanation": "The radius is 7 cm. Area=π(7²)=49π square centimeters."
+    }
+  ]
+}

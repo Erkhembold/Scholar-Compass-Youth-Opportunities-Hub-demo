@@ -1,0 +1,868 @@
+{
+  "title": "Scholar Compass — 50 Original Digital SAT Reading and Writing Exercises",
+  "description": "Original SAT-style practice questions; not official College Board questions. Difficulty labels are editorial estimates.",
+  "total_questions": 50,
+  "category_counts": {
+    "Craft and Structure": 13,
+    "Information and Ideas": 13,
+    "Expression of Ideas": 12,
+    "Standard English Conventions": 12
+  },
+  "difficulty_counts": {
+    "Easy": 13,
+    "Medium": 23,
+    "Hard": 14
+  },
+  "questions": [
+    {
+      "id": "RW-CS-001",
+      "section": "Reading and Writing",
+      "category": "Craft and Structure",
+      "skill": "Words in Context",
+      "difficulty": "Easy",
+      "passage": "The committee took a measured approach to the proposal, testing it in two classrooms before deciding whether to expand it.",
+      "question": "In the passage, the word “measured” most nearly means",
+      "answer_choices": {
+        "A": "calculated precisely",
+        "B": "cautious and deliberate",
+        "C": "limited in size",
+        "D": "formally recorded"
+      },
+      "correct_answer": "B",
+      "explanation": "The passage describes testing the proposal before expanding it, so “measured” means cautious and deliberate. “Calculated precisely” would require a numerical context; “limited in size” describes scale; “formally recorded” means documented."
+    },
+    {
+      "id": "RW-CS-002",
+      "section": "Reading and Writing",
+      "category": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Medium",
+      "passage": "For decades, researchers assumed that the pale markings on the moth’s wings served mainly as camouflage. A recent experiment, however, found that the markings also reflect ultraviolet light. Birds that can detect ultraviolet wavelengths avoided models bearing the markings more often than unmarked models. The finding suggests that the markings may help deter predators as well as conceal moths against tree bark.",
+      "question": "Which choice best describes the function of the final sentence?",
+      "answer_choices": {
+        "A": "It introduces a competing explanation that the passage later rejects.",
+        "B": "It summarizes the experimental procedure in chronological order.",
+        "C": "It explains how the experiment’s result broadens the proposed function of the markings.",
+        "D": "It identifies a limitation that makes the experiment inconclusive."
+      },
+      "correct_answer": "C",
+      "explanation": "The final sentence interprets the avoidance result as evidence for an additional function: predator deterrence. It does not reject the camouflage explanation or describe a procedural sequence."
+    },
+    {
+      "id": "RW-CS-003",
+      "section": "Reading and Writing",
+      "category": "Craft and Structure",
+      "skill": "Cross-Text Connections",
+      "difficulty": "Hard",
+      "passage": "Text 1: “Public libraries should extend evening hours because many residents who work standard shifts cannot use them during the day.”\n\nText 2: “Although evening access is valuable, libraries should first invest in mobile services that reach residents who cannot easily travel to a branch at any hour.”",
+      "question": "Which choice best describes how the authors’ views differ?",
+      "answer_choices": {
+        "A": "Text 1 emphasizes accessibility through scheduling, whereas Text 2 prioritizes accessibility through location.",
+        "B": "Text 1 argues that libraries are obsolete, whereas Text 2 argues that they should expand.",
+        "C": "Text 1 focuses on library budgets, whereas Text 2 focuses on employee training.",
+        "D": "Text 1 supports mobile services, whereas Text 2 opposes all changes to library services."
+      },
+      "correct_answer": "A",
+      "explanation": "Text 1 proposes changing hours; Text 2 proposes bringing services closer to users. Both support access, but they emphasize different barriers."
+    },
+    {
+      "id": "RW-CS-004",
+      "section": "Reading and Writing",
+      "category": "Craft and Structure",
+      "skill": "Words in Context",
+      "difficulty": "Medium",
+      "passage": "The team’s first trial yielded an unexpected result: seedlings exposed to moderate wind developed thicker stems than seedlings grown in still air.",
+      "question": "As used in the passage, “yielded” most nearly means",
+      "answer_choices": {
+        "A": "surrendered",
+        "B": "produced",
+        "C": "postponed",
+        "D": "cultivated"
+      },
+      "correct_answer": "B",
+      "explanation": "Here, the trial yielded, or produced, a result. The other choices do not fit the grammatical and scientific context."
+    },
+    {
+      "id": "RW-CS-005",
+      "section": "Reading and Writing",
+      "category": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Easy",
+      "passage": "In 2018, a city replaced several paved parking areas with small rain gardens. During heavy storms, the gardens collected runoff that would otherwise have flowed into drains. City engineers now monitor the sites to determine how well the gardens perform over time.",
+      "question": "Which choice best states the main purpose of the passage?",
+      "answer_choices": {
+        "A": "To argue that parking should be prohibited in cities",
+        "B": "To describe a local project designed to manage stormwater",
+        "C": "To explain why city engineers oppose green infrastructure",
+        "D": "To compare the cost of several drainage systems"
+      },
+      "correct_answer": "B",
+      "explanation": "The passage introduces the rain-garden project and explains its stormwater purpose and ongoing monitoring."
+    },
+    {
+      "id": "RW-CS-006",
+      "section": "Reading and Writing",
+      "category": "Craft and Structure",
+      "skill": "Cross-Text Connections",
+      "difficulty": "Medium",
+      "passage": "Text 1: “The new archive makes historical maps searchable by place name, allowing researchers to locate relevant documents quickly.”\n\nText 2: “Search tools are useful, but digitized maps can lose important details such as paper texture, marginal notes, and scale markings.”",
+      "question": "Which choice best describes the relationship between the texts?",
+      "answer_choices": {
+        "A": "Text 2 identifies a potential limitation of the resource praised in Text 1.",
+        "B": "Text 2 provides evidence that the archive contains inaccurate maps.",
+        "C": "Text 1 challenges the historical importance of physical maps.",
+        "D": "Text 1 and Text 2 make identical claims about search technology."
+      },
+      "correct_answer": "A",
+      "explanation": "Text 1 highlights the archive’s search benefits; Text 2 cautions that digitization may omit physical details."
+    },
+    {
+      "id": "RW-CS-007",
+      "section": "Reading and Writing",
+      "category": "Craft and Structure",
+      "skill": "Words in Context",
+      "difficulty": "Hard",
+      "passage": "The survey’s findings qualify the assumption that remote work always reduces collaboration: teams with scheduled in-person meetings reported stronger coordination than teams that met only online.",
+      "question": "As used in the passage, “qualify” most nearly means",
+      "answer_choices": {
+        "A": "make eligible",
+        "B": "modify or limit",
+        "C": "certify officially",
+        "D": "explain in detail"
+      },
+      "correct_answer": "B",
+      "explanation": "The findings qualify the assumption by making it less absolute, not by making workers eligible or certifying anything."
+    },
+    {
+      "id": "RW-CS-008",
+      "section": "Reading and Writing",
+      "category": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Medium",
+      "passage": "Some historians once treated oral accounts as unreliable because they could change as they were retold. More recent studies compare oral histories with maps, material evidence, and written records. In one study, accounts from a coastal village accurately preserved the location of a harbor that had disappeared beneath later construction.",
+      "question": "Which choice best describes the role of the example about the coastal village?",
+      "answer_choices": {
+        "A": "It provides a case in which oral history was supported by other evidence.",
+        "B": "It demonstrates that written records are generally inaccurate.",
+        "C": "It introduces a new topic unrelated to oral history.",
+        "D": "It explains why the harbor was deliberately destroyed."
+      },
+      "correct_answer": "A",
+      "explanation": "The example illustrates how oral accounts can preserve information that can be corroborated by other evidence."
+    },
+    {
+      "id": "RW-CS-009",
+      "section": "Reading and Writing",
+      "category": "Craft and Structure",
+      "skill": "Cross-Text Connections",
+      "difficulty": "Hard",
+      "passage": "Text 1: “Automated translation can make public information available to more people, especially when a human translator is not immediately available.”\n\nText 2: “For legal and medical documents, automated translation should be reviewed by qualified people because small wording errors can have serious consequences.”",
+      "question": "Which statement would both authors most likely agree with?",
+      "answer_choices": {
+        "A": "Automated translation should never be used for public information.",
+        "B": "Translation technology can be useful, but its use should account for context and risk.",
+        "C": "Human translators are unnecessary when software is available.",
+        "D": "Legal and medical documents are the only texts worth translating."
+      },
+      "correct_answer": "B",
+      "explanation": "Text 1 recognizes access benefits and Text 2 stresses review in high-stakes contexts. Both imply that use should be context-sensitive."
+    },
+    {
+      "id": "RW-CS-010",
+      "section": "Reading and Writing",
+      "category": "Craft and Structure",
+      "skill": "Words in Context",
+      "difficulty": "Easy",
+      "passage": "The team collected monthly measurements to sustain its claim that the wetland was recovering rather than relying on a single observation.",
+      "question": "As used in the passage, “sustain” most nearly means",
+      "answer_choices": {
+        "A": "support",
+        "B": "endure",
+        "C": "finance",
+        "D": "experience"
+      },
+      "correct_answer": "A",
+      "explanation": "The measurements are used to support the claim with evidence."
+    },
+    {
+      "id": "RW-CS-011",
+      "section": "Reading and Writing",
+      "category": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Hard",
+      "passage": "A common explanation for the decline of urban songbirds is the loss of nesting sites. Yet a five-year study found that neighborhoods with similar tree cover had different bird populations. Researchers then compared nighttime light levels and found fewer nesting attempts in the brightest areas. The study does not establish that artificial light is the only cause, but it identifies a factor that earlier surveys had overlooked.",
+      "question": "Which choice best describes the passage’s overall structure?",
+      "answer_choices": {
+        "A": "It presents a familiar explanation, introduces evidence for an additional factor, and states a limitation.",
+        "B": "It lists several causes and ranks them by importance.",
+        "C": "It describes an experiment and argues that its results should be disregarded.",
+        "D": "It compares two species and explains why one replaced the other."
+      },
+      "correct_answer": "A",
+      "explanation": "The passage moves from a common explanation to a study suggesting light pollution as another factor, then carefully limits the conclusion."
+    },
+    {
+      "id": "RW-CS-012",
+      "section": "Reading and Writing",
+      "category": "Craft and Structure",
+      "skill": "Cross-Text Connections",
+      "difficulty": "Medium",
+      "passage": "Text 1: “Schools should replace printed textbooks with tablets to reduce paper use and make updates easier.”\n\nText 2: “Digital materials can be convenient, but schools must consider device costs, reliable internet access, and the effects of prolonged screen use.”",
+      "question": "How would the author of Text 2 most likely respond to the proposal in Text 1?",
+      "answer_choices": {
+        "A": "By supporting the proposal without reservation",
+        "B": "By arguing that printed textbooks should be eliminated immediately",
+        "C": "By asking schools to weigh environmental benefits against practical concerns",
+        "D": "By claiming that digital materials cannot be updated"
+      },
+      "correct_answer": "C",
+      "explanation": "Text 2 acknowledges advantages but calls attention to implementation trade-offs."
+    },
+    {
+      "id": "RW-CS-013",
+      "section": "Reading and Writing",
+      "category": "Craft and Structure",
+      "skill": "Words in Context",
+      "difficulty": "Medium",
+      "passage": "The researchers developed a novel method for detecting microplastics in river sediment, combining two techniques that had previously been used separately.",
+      "question": "As used in the passage, “novel” most nearly means",
+      "answer_choices": {
+        "A": "fictional",
+        "B": "unusual or new",
+        "C": "entertaining",
+        "D": "lengthy"
+      },
+      "correct_answer": "B",
+      "explanation": "The method is novel because it is new, not because it is a work of fiction."
+    },
+    {
+      "id": "RW-II-001",
+      "section": "Reading and Writing",
+      "category": "Information and Ideas",
+      "skill": "Central Ideas and Details",
+      "difficulty": "Easy",
+      "passage": "A team studying desert plants found that some species open their stomata mainly at night. This pattern reduces water loss during the hottest hours, allowing the plants to conserve moisture in dry environments.",
+      "question": "Which choice best states the main idea of the passage?",
+      "answer_choices": {
+        "A": "Desert plants grow only during nighttime.",
+        "B": "Some desert plants reduce water loss by opening stomata at night.",
+        "C": "All plants close their stomata permanently in hot weather.",
+        "D": "Nighttime temperatures are always higher than daytime temperatures."
+      },
+      "correct_answer": "B",
+      "explanation": "The passage directly explains the adaptation and its water-conservation benefit."
+    },
+    {
+      "id": "RW-II-002",
+      "section": "Reading and Writing",
+      "category": "Information and Ideas",
+      "skill": "Command of Evidence",
+      "difficulty": "Medium",
+      "passage": "Researchers claim that a new roof coating keeps buildings cooler by reflecting more sunlight than conventional roofing material.",
+      "question": "Which finding would most directly support the researchers’ claim that the coating reduces heat absorption?",
+      "answer_choices": {
+        "A": "Buildings with the coating had lower indoor temperatures during sunny afternoons than comparable buildings with conventional roofs.",
+        "B": "The coating was less expensive to transport than expected.",
+        "C": "Residents preferred the coating’s appearance.",
+        "D": "The coating was available in three colors."
+      },
+      "correct_answer": "A",
+      "explanation": "Lower indoor temperatures under comparable sunny conditions directly support reduced heat absorption."
+    },
+    {
+      "id": "RW-II-003",
+      "section": "Reading and Writing",
+      "category": "Information and Ideas",
+      "skill": "Inferences",
+      "difficulty": "Hard",
+      "passage": "A lake’s water level fell during a dry summer. However, measurements showed that the lake’s inflow from rivers remained nearly constant, while water loss through evaporation increased substantially during unusually hot weeks.",
+      "question": "Which inference is best supported by the passage?",
+      "answer_choices": {
+        "A": "Reduced river inflow was the primary cause of the falling water level.",
+        "B": "Higher evaporation likely contributed to the lake’s declining water level.",
+        "C": "The lake’s water level would have risen without river inflow.",
+        "D": "The lake receives no water from underground sources."
+      },
+      "correct_answer": "B",
+      "explanation": "The evidence links increased evaporation with the decline; the other statements go beyond the information given."
+    },
+    {
+      "id": "RW-II-004",
+      "section": "Reading and Writing",
+      "category": "Information and Ideas",
+      "skill": "Central Ideas and Details",
+      "difficulty": "Medium",
+      "passage": "To test a low-cost water filter, researchers divided identical samples of contaminated water into two groups. One group passed through the filter; the other did not. Both groups were tested using the same procedure.",
+      "question": "According to the passage, why did the researchers use a control group?",
+      "answer_choices": {
+        "A": "To make the contaminated water more concentrated",
+        "B": "To determine whether changes occurred without the filter",
+        "C": "To ensure that the filter was used only once",
+        "D": "To compare two different filter designs"
+      },
+      "correct_answer": "B",
+      "explanation": "The untreated group provides a baseline for judging the effect of the filter."
+    },
+    {
+      "id": "RW-II-005",
+      "section": "Reading and Writing",
+      "category": "Information and Ideas",
+      "skill": "Command of Evidence",
+      "difficulty": "Medium",
+      "passage": "A city compared average bus travel times before and after changing a route. Before: 42 minutes. After: 34 minutes. Passenger numbers remained approximately the same.",
+      "question": "Which choice best uses the data to support the claim that the new route shortened commutes?",
+      "answer_choices": {
+        "A": "Passenger numbers remained approximately the same.",
+        "B": "Average travel time decreased by 8 minutes after the route change.",
+        "C": "The route was changed during the spring.",
+        "D": "Some passengers preferred the old route."
+      },
+      "correct_answer": "B",
+      "explanation": "The eight-minute decrease is direct quantitative evidence of shorter commutes."
+    },
+    {
+      "id": "RW-II-006",
+      "section": "Reading and Writing",
+      "category": "Information and Ideas",
+      "skill": "Inferences",
+      "difficulty": "Easy",
+      "passage": "After introducing an audio guide in three languages, the museum recorded a 20 percent increase in visitors who selected a guided tour. The museum plans to add two more languages next year.",
+      "question": "What can reasonably be inferred about the museum’s new audio guide?",
+      "answer_choices": {
+        "A": "The audio guide may have made tours accessible to more visitors.",
+        "B": "Every visitor prefers audio guides to human guides.",
+        "C": "The museum will stop offering human guides.",
+        "D": "The audio guide caused the museum’s admission prices to fall."
+      },
+      "correct_answer": "A",
+      "explanation": "The increase in guided-tour selection and planned language expansion support the inference that access improved."
+    },
+    {
+      "id": "RW-II-007",
+      "section": "Reading and Writing",
+      "category": "Information and Ideas",
+      "skill": "Central Ideas and Details",
+      "difficulty": "Hard",
+      "passage": "Researchers tracking migratory fish found that individuals released farther upstream did not always travel farther downstream. Instead, fish released near tributaries often paused there, while fish released in the main channel moved more continuously. The researchers suggest that local water conditions may influence migration patterns, though additional seasons of data are needed.",
+      "question": "Which choice best summarizes the passage?",
+      "answer_choices": {
+        "A": "Fish migration is determined entirely by release distance.",
+        "B": "The location of release may affect movement patterns, and local conditions may help explain the differences.",
+        "C": "Tributaries prevent migratory fish from reaching the ocean.",
+        "D": "Researchers have established that water temperature is the only factor affecting migration."
+      },
+      "correct_answer": "B",
+      "explanation": "This captures the observed difference and the researchers’ cautious interpretation without overstating certainty."
+    },
+    {
+      "id": "RW-II-008",
+      "section": "Reading and Writing",
+      "category": "Information and Ideas",
+      "skill": "Command of Evidence",
+      "difficulty": "Hard",
+      "passage": "A school introduced weekly retrieval-practice sessions. Teachers claim that the sessions improved long-term vocabulary retention.",
+      "question": "Which additional evidence would best strengthen the claim that the program improved students’ retention of vocabulary?",
+      "answer_choices": {
+        "A": "Students who participated remembered more of the words on a delayed test than comparable students who did not participate.",
+        "B": "Students said that the sessions were shorter than regular lessons.",
+        "C": "Teachers used different colored worksheets during the sessions.",
+        "D": "The school purchased new dictionaries that year."
+      },
+      "correct_answer": "A",
+      "explanation": "A delayed comparison test directly measures retention and helps isolate the program’s effect."
+    },
+    {
+      "id": "RW-II-009",
+      "section": "Reading and Writing",
+      "category": "Information and Ideas",
+      "skill": "Central Ideas and Details",
+      "difficulty": "Medium",
+      "passage": "In a study of rooftop gardens, researchers found that plots with deeper soil retained more water after rainfall than plots with shallow soil. The study did not examine whether deeper soil increased plant growth.",
+      "question": "Which statement is supported by the passage?",
+      "answer_choices": {
+        "A": "Deeper soil retained more water in the studied plots.",
+        "B": "Deeper soil always produces larger plants.",
+        "C": "Shallow soil cannot support rooftop gardens.",
+        "D": "Rooftop gardens prevent all stormwater runoff."
+      },
+      "correct_answer": "A",
+      "explanation": "The passage explicitly reports greater water retention and says plant growth was not examined."
+    },
+    {
+      "id": "RW-II-010",
+      "section": "Reading and Writing",
+      "category": "Information and Ideas",
+      "skill": "Inferences",
+      "difficulty": "Medium",
+      "passage": "A manufacturer replaced a machine’s fixed maintenance schedule with a system that monitors vibration. Maintenance records show fewer unexpected shutdowns after the change, although planned maintenance visits became slightly more frequent.",
+      "question": "Which inference is best supported?",
+      "answer_choices": {
+        "A": "The monitoring system eliminated all maintenance needs.",
+        "B": "More frequent planned maintenance may have helped reduce unexpected shutdowns.",
+        "C": "The machines became less expensive to operate in every respect.",
+        "D": "Vibration has no relationship to machine performance."
+      },
+      "correct_answer": "B",
+      "explanation": "The data support a possible connection between proactive maintenance and fewer unexpected shutdowns."
+    },
+    {
+      "id": "RW-II-011",
+      "section": "Reading and Writing",
+      "category": "Information and Ideas",
+      "skill": "Command of Evidence",
+      "difficulty": "Easy",
+      "passage": "A town launched a recycling campaign in April and claims that participation increased.",
+      "question": "Which evidence best supports the claim that the town’s recycling campaign increased participation?",
+      "answer_choices": {
+        "A": "The campaign logo used green lettering.",
+        "B": "The number of households placing recycling bins outside rose from 310 in March to 465 in June.",
+        "C": "The town council met twice in April.",
+        "D": "Residents received a brochure about composting."
+      },
+      "correct_answer": "B",
+      "explanation": "The before-and-after participation counts directly measure the claimed increase."
+    },
+    {
+      "id": "RW-II-012",
+      "section": "Reading and Writing",
+      "category": "Information and Ideas",
+      "skill": "Central Ideas and Details",
+      "difficulty": "Hard",
+      "passage": "A study of urban trees found that trees along streets with wider sidewalks had higher survival rates. The researchers note, however, that those streets also had larger planting pits and more frequent maintenance.",
+      "question": "Which choice best describes the researchers’ conclusion?",
+      "answer_choices": {
+        "A": "Wider sidewalks alone guarantee tree survival.",
+        "B": "Several features of street design and maintenance may be associated with tree survival, but the study cannot isolate the effect of sidewalk width.",
+        "C": "Planting pits have no effect on tree growth.",
+        "D": "Maintenance reduces tree survival on narrow streets."
+      },
+      "correct_answer": "B",
+      "explanation": "The passage explicitly notes confounding factors and therefore does not support attributing the outcome to sidewalk width alone."
+    },
+    {
+      "id": "RW-II-013",
+      "section": "Reading and Writing",
+      "category": "Information and Ideas",
+      "skill": "Inferences",
+      "difficulty": "Medium",
+      "passage": "In a laboratory test, Material X bent without cracking at low temperatures, while Material Y became brittle. At room temperature, both materials had similar strength.",
+      "question": "What is the most reasonable inference about the two materials?",
+      "answer_choices": {
+        "A": "Material X may be more suitable for products exposed to cold conditions.",
+        "B": "Material Y is stronger at every temperature.",
+        "C": "Material X cannot be used at room temperature.",
+        "D": "The materials have identical behavior in all conditions."
+      },
+      "correct_answer": "A",
+      "explanation": "X retained flexibility in the cold, a relevant property for cold-exposed products."
+    },
+    {
+      "id": "RW-EI-001",
+      "section": "Reading and Writing",
+      "category": "Expression of Ideas",
+      "skill": "Transitions",
+      "difficulty": "Easy",
+      "passage": "The first prototype was inexpensive to build. _____, it broke after only a few hours of testing, so the team redesigned its frame.",
+      "question": "Which choice completes the text with the most logical transition?",
+      "answer_choices": {
+        "A": "For example",
+        "B": "Nevertheless",
+        "C": "Similarly",
+        "D": "In addition"
+      },
+      "correct_answer": "B",
+      "explanation": "“Nevertheless” signals contrast between low cost and poor durability."
+    },
+    {
+      "id": "RW-EI-002",
+      "section": "Reading and Writing",
+      "category": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Medium",
+      "passage": "Notes: Researcher A tested 40 samples of river water and detected microplastics in 31. Researcher B tested 25 samples from a different river and detected microplastics in 19.",
+      "question": "The student wants to emphasize the two researchers’ shared finding. Which choice best uses the notes?",
+      "answer_choices": {
+        "A": "Researcher A tested more samples than Researcher B.",
+        "B": "Both researchers detected microplastics in most of the water samples they tested.",
+        "C": "Researcher B studied a different river from Researcher A.",
+        "D": "Researcher A and Researcher B used exactly the same number of samples."
+      },
+      "correct_answer": "B",
+      "explanation": "The shared finding is that both detected microplastics in a majority of samples."
+    },
+    {
+      "id": "RW-EI-003",
+      "section": "Reading and Writing",
+      "category": "Expression of Ideas",
+      "skill": "Transitions",
+      "difficulty": "Medium",
+      "passage": "The first telescope images were blurry because the mirror contained tiny imperfections. Engineers later developed a more precise polishing method. _____, the new mirror produced much sharper images.",
+      "question": "Which choice best completes the text?",
+      "answer_choices": {
+        "A": "As a result",
+        "B": "In contrast",
+        "C": "For instance",
+        "D": "Meanwhile"
+      },
+      "correct_answer": "A",
+      "explanation": "The sharper images are the result of the improved polishing method."
+    },
+    {
+      "id": "RW-EI-004",
+      "section": "Reading and Writing",
+      "category": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Hard",
+      "passage": "Notes: The city installed 12 smart traffic signals at four intersections. Average waiting time fell by 9%. The pilot lasted six weeks. Traffic volume was unusually low during two weeks of the pilot.",
+      "question": "The student wants to argue that the city’s pilot program was promising but not conclusive. Which choice best uses the notes?",
+      "answer_choices": {
+        "A": "The city installed 12 smart signals at four intersections.",
+        "B": "The six-week pilot suggests that smart signals may reduce waiting times, but unusual traffic conditions mean the results should be interpreted cautiously.",
+        "C": "Traffic volume was low for two weeks, so the signals had no effect.",
+        "D": "The program conclusively proves that smart signals will reduce waiting time throughout the city."
+      },
+      "correct_answer": "B",
+      "explanation": "It includes the positive result and the limitation, avoiding an overconfident conclusion."
+    },
+    {
+      "id": "RW-EI-005",
+      "section": "Reading and Writing",
+      "category": "Expression of Ideas",
+      "skill": "Transitions",
+      "difficulty": "Easy",
+      "passage": "The fossil is unusually small. _____, its structure provides important evidence about how the species developed.",
+      "question": "Which transition best completes the text?",
+      "answer_choices": {
+        "A": "Even so",
+        "B": "For this reason",
+        "C": "In the same way",
+        "D": "Therefore"
+      },
+      "correct_answer": "A",
+      "explanation": "“Even so” contrasts small size with scientific importance."
+    },
+    {
+      "id": "RW-EI-006",
+      "section": "Reading and Writing",
+      "category": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Medium",
+      "passage": "Notes: The library opened in 1998 with 2,000 books. It added a digital archive in 2012. In 2025, it offered 18,000 print titles and access to 40,000 digital titles.",
+      "question": "The student wants to highlight the library’s growth over time. Which choice best uses the notes?",
+      "answer_choices": {
+        "A": "The library opened in 1998.",
+        "B": "Since opening with 2,000 books in 1998, the library has expanded its resources to include 18,000 print titles and 40,000 digital titles.",
+        "C": "The library added a digital archive in 2012.",
+        "D": "The library has more digital titles than print titles."
+      },
+      "correct_answer": "B",
+      "explanation": "This sentence emphasizes growth from the original collection to current holdings."
+    },
+    {
+      "id": "RW-EI-007",
+      "section": "Reading and Writing",
+      "category": "Expression of Ideas",
+      "skill": "Transitions",
+      "difficulty": "Hard",
+      "passage": "Some researchers argue that the ancient settlement was abandoned because of drought. _____, evidence of continued trade with nearby communities suggests that the decline may have been gradual rather than sudden.",
+      "question": "Which choice best completes the text?",
+      "answer_choices": {
+        "A": "Accordingly",
+        "B": "However",
+        "C": "For example",
+        "D": "Likewise"
+      },
+      "correct_answer": "B",
+      "explanation": "“However” introduces evidence that complicates the drought explanation."
+    },
+    {
+      "id": "RW-EI-008",
+      "section": "Reading and Writing",
+      "category": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Easy",
+      "passage": "Notes: A student team planted native grasses beside the school football field. The project aims to reduce soil erosion.",
+      "question": "The student wants to identify the location and purpose of the project. Which choice best uses the notes?",
+      "answer_choices": {
+        "A": "The school has a football field.",
+        "B": "A student team planted native grasses beside the school football field to help reduce soil erosion.",
+        "C": "Native grasses are found in many regions.",
+        "D": "Soil erosion can occur after heavy rain."
+      },
+      "correct_answer": "B",
+      "explanation": "It combines the location, action, and purpose in one concise sentence."
+    },
+    {
+      "id": "RW-EI-009",
+      "section": "Reading and Writing",
+      "category": "Expression of Ideas",
+      "skill": "Transitions",
+      "difficulty": "Medium",
+      "passage": "The survey included students from six schools. _____, the researchers caution that the sample may not represent students in remote communities that were not included.",
+      "question": "Which transition best completes the text?",
+      "answer_choices": {
+        "A": "In other words",
+        "B": "For example",
+        "C": "Still",
+        "D": "Therefore"
+      },
+      "correct_answer": "C",
+      "explanation": "“Still” signals a qualification despite the broad sample."
+    },
+    {
+      "id": "RW-EI-010",
+      "section": "Reading and Writing",
+      "category": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Hard",
+      "passage": "Notes: Method A processed 500 images in 10 minutes. Method B processed 420 images in 10 minutes. Tests used identical hardware. Image accuracy was not measured.",
+      "question": "The student wants to compare the efficiency of two methods while preserving the limitation in the notes. Which choice best uses the notes?",
+      "answer_choices": {
+        "A": "Method A was faster than Method B in the test, processing 500 images versus 420 in 10 minutes, although the test did not assess accuracy.",
+        "B": "Method A is more accurate than Method B.",
+        "C": "Method B processed 420 images in 10 minutes.",
+        "D": "Method A is the best image-processing method for every task."
+      },
+      "correct_answer": "A",
+      "explanation": "It makes a supported speed comparison and explicitly notes that accuracy was not measured."
+    },
+    {
+      "id": "RW-EI-011",
+      "section": "Reading and Writing",
+      "category": "Expression of Ideas",
+      "skill": "Transitions",
+      "difficulty": "Medium",
+      "passage": "The first analysis focused on temperature. The second included humidity and wind speed as well. _____, the second analysis offered a more complete picture of local conditions.",
+      "question": "Which choice completes the text with the most logical transition?",
+      "answer_choices": {
+        "A": "Consequently",
+        "B": "Nevertheless",
+        "C": "Instead",
+        "D": "Otherwise"
+      },
+      "correct_answer": "A",
+      "explanation": "The added variables lead to a more complete analysis."
+    },
+    {
+      "id": "RW-EI-012",
+      "section": "Reading and Writing",
+      "category": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Medium",
+      "passage": "Notes: A team discovered a new cave chamber in 2024. The chamber had been mapped from the surface in 1987. Its entrance was hidden behind a rockfall.",
+      "question": "The student wants to emphasize the unusual timing of the discovery. Which choice best uses the notes?",
+      "answer_choices": {
+        "A": "The cave was mapped in 1987.",
+        "B": "Although the chamber had been mapped from the surface in 1987, researchers did not physically discover it until 2024 because its entrance was concealed by a rockfall.",
+        "C": "A rockfall can block a cave entrance.",
+        "D": "Researchers explored the cave in 2024."
+      },
+      "correct_answer": "B",
+      "explanation": "It captures the contrast between earlier mapping and later physical discovery, explaining why."
+    },
+    {
+      "id": "RW-SEC-001",
+      "section": "Reading and Writing",
+      "category": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Easy",
+      "passage": "The observatory closed for repairs _____ its telescope will reopen to visitors in June.",
+      "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "answer_choices": {
+        "A": ", and",
+        "B": "; and",
+        "C": ",",
+        "D": "and,"
+      },
+      "correct_answer": "A",
+      "explanation": "The sentence contains two independent clauses joined by the coordinating conjunction “and”; a comma belongs before the conjunction."
+    },
+    {
+      "id": "RW-SEC-002",
+      "section": "Reading and Writing",
+      "category": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Medium",
+      "passage": "Each of the laboratory’s sensors _____ calibrated before the experiment began.",
+      "question": "Which choice completes the text?",
+      "answer_choices": {
+        "A": "were",
+        "B": "have been",
+        "C": "was",
+        "D": "are"
+      },
+      "correct_answer": "C",
+      "explanation": "The subject “Each” is singular, so it takes the singular verb “was.”"
+    },
+    {
+      "id": "RW-SEC-003",
+      "section": "Reading and Writing",
+      "category": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Hard",
+      "passage": "The researchers published their findings in a journal _____ the data set, however, remained available only upon request.",
+      "question": "Which choice completes the text so that it conforms to Standard English?",
+      "answer_choices": {
+        "A": ",",
+        "B": ";",
+        "C": ":",
+        "D": "and,"
+      },
+      "correct_answer": "B",
+      "explanation": "Two independent clauses are joined without a coordinating conjunction; a semicolon correctly separates them. “However” is an interrupter in the second clause."
+    },
+    {
+      "id": "RW-SEC-004",
+      "section": "Reading and Writing",
+      "category": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Easy",
+      "passage": "The collection of ancient coins _____ displayed in the museum’s east wing.",
+      "question": "Which choice completes the text?",
+      "answer_choices": {
+        "A": "are",
+        "B": "were",
+        "C": "is",
+        "D": "have been"
+      },
+      "correct_answer": "C",
+      "explanation": "The subject is “collection,” singular, not “coins,” so the singular verb “is” is required."
+    },
+    {
+      "id": "RW-SEC-005",
+      "section": "Reading and Writing",
+      "category": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Medium",
+      "passage": "The river flooded the lower fields _____ farmers moved their equipment to higher ground.",
+      "question": "Which choice best completes the sentence?",
+      "answer_choices": {
+        "A": ", therefore",
+        "B": "; therefore,",
+        "C": "therefore;",
+        "D": ", therefore;"
+      },
+      "correct_answer": "B",
+      "explanation": "A semicolon can join the two independent clauses, and “therefore” is followed by a comma."
+    },
+    {
+      "id": "RW-SEC-006",
+      "section": "Reading and Writing",
+      "category": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Medium",
+      "passage": "By the time the train arrived, the passengers _____ on the platform for nearly an hour.",
+      "question": "Which choice completes the text?",
+      "answer_choices": {
+        "A": "wait",
+        "B": "have waited",
+        "C": "had been waiting",
+        "D": "are waiting"
+      },
+      "correct_answer": "C",
+      "explanation": "The past perfect progressive describes an action continuing up to another past event."
+    },
+    {
+      "id": "RW-SEC-007",
+      "section": "Reading and Writing",
+      "category": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Easy",
+      "passage": "The experiment required three materials _____ copper wire, distilled water, and a glass container.",
+      "question": "Which choice correctly punctuates the sentence?",
+      "answer_choices": {
+        "A": ",",
+        "B": ";",
+        "C": ":",
+        "D": "—,"
+      },
+      "correct_answer": "C",
+      "explanation": "A colon correctly introduces a list after a complete independent clause."
+    },
+    {
+      "id": "RW-SEC-008",
+      "section": "Reading and Writing",
+      "category": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Hard",
+      "passage": "Neither the field researchers nor the project director _____ willing to publish the preliminary results before the data were checked.",
+      "question": "Which choice completes the text?",
+      "answer_choices": {
+        "A": "were",
+        "B": "are",
+        "C": "was",
+        "D": "have been"
+      },
+      "correct_answer": "C",
+      "explanation": "With “neither…nor,” the verb agrees with the nearer subject. “Project director” is singular, so “was” is correct."
+    },
+    {
+      "id": "RW-SEC-009",
+      "section": "Reading and Writing",
+      "category": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Medium",
+      "passage": "The sculpture, which was made from recycled steel _____ weighs nearly two tons.",
+      "question": "Which choice completes the text?",
+      "answer_choices": {
+        "A": ",",
+        "B": ";",
+        "C": ":",
+        "D": "—"
+      },
+      "correct_answer": "A",
+      "explanation": "The nonessential relative clause ends before the main verb phrase, so a closing comma is needed."
+    },
+    {
+      "id": "RW-SEC-010",
+      "section": "Reading and Writing",
+      "category": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Medium",
+      "passage": "The new policy will affect students _____ submit applications after September 1.",
+      "question": "Which choice completes the text?",
+      "answer_choices": {
+        "A": "who",
+        "B": "which",
+        "C": "whom",
+        "D": "whose"
+      },
+      "correct_answer": "A",
+      "explanation": "“Who” is the subject of the verb “submit” and refers to people."
+    },
+    {
+      "id": "RW-SEC-011",
+      "section": "Reading and Writing",
+      "category": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Hard",
+      "passage": "The observatory’s location is ideal for viewing faint stars _____ it is far from major sources of artificial light.",
+      "question": "Which choice best completes the sentence?",
+      "answer_choices": {
+        "A": ", because",
+        "B": "; because",
+        "C": "because,",
+        "D": ": because"
+      },
+      "correct_answer": "A",
+      "explanation": "The dependent clause introduced by “because” follows the independent clause; a comma is appropriate here to clarify the causal explanation."
+    },
+    {
+      "id": "RW-SEC-012",
+      "section": "Reading and Writing",
+      "category": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Easy",
+      "passage": "The list of required documents _____ on the admissions website.",
+      "question": "Which choice completes the text?",
+      "answer_choices": {
+        "A": "appear",
+        "B": "appears",
+        "C": "appearing",
+        "D": "have appeared"
+      },
+      "correct_answer": "B",
+      "explanation": "The singular subject “list” takes the singular verb “appears."
+    }
+  ]
+}
