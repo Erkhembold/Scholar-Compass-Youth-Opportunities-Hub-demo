@@ -10,8 +10,8 @@ test("writing tasks: unique ids, valid types, task1 has data, correct minimums",
     assert.ok(t.prompt.length >= 20 && t.prompt.length <= 1500, t.id);
     if (t.type === "task1") {
       assert.equal(t.minWords, 150);
-      assert.ok(t.dataTable && taskDataToText(t).length <= 2500, t.id);
-      for (const r of t.dataTable.rows) assert.equal(r.length, t.dataTable.columns.length, t.id);
+      assert.ok((t.dataTable || t.visual) && taskDataToText(t).length <= 2500, t.id);
+      for (const r of t.dataTable?.rows || []) assert.equal(r.length, t.dataTable.columns.length, t.id);
     } else {
       assert.equal(t.minWords, 250);
       assert.ok(!t.dataTable);

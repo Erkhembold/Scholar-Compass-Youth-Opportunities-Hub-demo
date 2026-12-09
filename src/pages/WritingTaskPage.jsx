@@ -9,11 +9,31 @@ import { submitEssay, fetchMyAssessments, countRecentEvaluations } from "../util
 import { writingAssessmentHref, writingAssessmentsHref } from "../router.js";
 import WritingLivePanel from "../components/WritingLivePanel.jsx";
 import WritingAssessmentView from "../components/WritingAssessmentView.jsx";
+import WritingVisual from "../components/WritingVisual.jsx";
 
 const MIN_TO_SUBMIT = 50;
 
 function wordCount(text) {
   return text.trim().split(/\s+/).filter(Boolean).length;
+}
+
+// Drafts are kept in this browser only (never sent anywhere until submitted).
+const draftKey = (userId, taskId) => `sc-writing-draft:${userId}:${taskId}`;
+function loadDraft(key) {
+  try {
+    return window.localStorage.getItem(key) || "";
+  } catch {
+    return "";
+  }
+}
+function saveDraft(key, text) {
+  try {
+    if (text) window.localStorage.setItem(key, text);
+    else window.localStorage.removeItem(key);
+    return true;
+  } catch {
+    return false;
+  }
 }
 
 function fmtClock(sec) {
@@ -48,6 +68,25 @@ export default function WritingTaskPage({ id }) {
   // server returns the stored result instead of paying for a second AI call).
   const requestRef = useRef({ essay: null, id: null });
 
+  // Draft autosave: restore once per task, then save shortly after typing stops.
+  const [draftState, setDraftState] = useState("idle"); // idle | saved | unavailable
+  const draftLoaded = useRef(null);
+  const dKey = user && task ? draftKey(user.id, task.id) : null;
+  useEffect(() => {
+    if (!dKey || draftLoaded.current === dKey) return;
+    draftLoaded.current = dKey;
+    const d = loadDraft(dKey);
+    if (d) {
+      setEssay(d);
+      setDraftState("saved");
+    }
+  }, [dKey]);
+  useEffect(() => {
+    if (!dKey || draftLoaded.current !== dKey || assessment) return undefined;
+    const tm = setTimeout(() => setDraftState(saveDraft(dKey, essay) ? (essay ? "saved" : "idle") : "unavailable"), 800);
+    return () => clearTimeout(tm);
+  }, [essay, dKey, assessment]);
+
   useEffect(() => {
     let cancelled = false;
     if (!user || !supabase || !task) return undefined;
@@ -76,6 +115,7 @@ export default function WritingTaskPage({ id }) {
   const left = used === null ? null : Math.max(0, WRITING_DAILY_LIMIT - used);
   const canSubmit = !!user && !submitting && words >= MIN_TO_SUBMIT && (left === null || left > 0);
   const secondsLeft = task.suggestedMinutes * 60 - elapsed;
+  const progress = Math.min(100, Math.round((words / task.minWords) * 100));
 
   async function handleSubmit() {
     setError(null);
@@ -91,6 +131,7 @@ export default function WritingTaskPage({ id }) {
         durationSeconds: timerOn ? elapsed : undefined,
       });
       setAssessment(a);
+      if (dKey) saveDraft(dKey, "");
       setTimerOn(false);
       recordActivity("ielts_writing", task.id);
       setUsed((u) => (u === null ? u : u + 1));
@@ -121,6 +162,8 @@ export default function WritingTaskPage({ id }) {
         </p>
         <h1 className="section__title">{task.title}</h1>
         <p className="section__lede wr-page__prompt">{task.prompt}</p>
+
+        <WritingVisual visual={task.visual} />
 
         {task.dataTable && (
           <div className="wr-table-wrap">
@@ -171,10 +214,15 @@ export default function WritingTaskPage({ id }) {
               placeholder={t("Write your essay here…")}
               aria-label={t("Essay")}
             />
+            <div className="wr-progress" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={progress} aria-label={t("Word count progress")}>
+              <span style={{ width: `${progress}%` }} className={progress >= 100 ? "wr-progress--done" : ""} />
+            </div>
             <p className={`wr-editor__count ${underLimit ? "wr-editor__count--warn" : ""}`}>
               {words} {t("words")} ({t("minimum")} {task.minWords}
               {words > 0 && words < MIN_TO_SUBMIT ? `, ${t("at least")} ${MIN_TO_SUBMIT} ${t("to submit")}` : ""})
               {left !== null && user ? ` · ${left} ${t("AI assessments left (24 h)")}` : ""}
+              {draftState === "saved" ? ` · ${t("Draft saved on this device")}` : ""}
+              {draftState === "unavailable" ? ` · ${t("Draft cannot be saved in this browser")}` : ""}
             </p>
 
             {!assessment ? (

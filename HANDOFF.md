@@ -1211,3 +1211,16 @@ Front end is deployed-ready; the planner shows "being set up" until the SQL is r
 - **Content:** `src/data/writingTasks.js` — 5 Task 2 prompts (ids unchanged) + 4 original Task 1 prompts whose data is a table (the table text is also sent to the AI so it can check the student's numbers). Routes: `#/ielts/writing/:id`, `#/ielts/writing-assessments` (history + trend), `#/ielts/writing-assessments/:id` (stored result).
 - **Legacy:** old `writing_attempts` table and the old English-only evaluator output are no longer used by the UI (old rows are kept, untouched).
 - **Not verified live:** no AI key / Supabase access from the sandbox; the real model's scoring quality has NOT been tested. Calibrate against a few real essays before promoting it.
+
+## IELTS Writing upgrade (wr-v2) - Dec 9
+
+The feature already existed (evaluate-essay edge function, writing_assessments, ai_usage_log, Task 1/2 pages, history). This step filled gaps only.
+
+Changed:
+- `supabase/functions/evaluate-essay/index.ts`: PROMPT_VERSION `wr-v2`. New result fields (stored in the existing `result` jsonb, NO migration needed): `corrections[].type` (grammar|unnatural|vocabulary|style), `improvedParagraph` (must be a real paragraph of the essay), `confidence` (forced low for off-topic or under 120 words), `limitations[]`. `stripMarkers()` removes `<<<ESSAY` / `ESSAY>>>` look-alikes from the essay before it reaches the model. Prompt now tells the model to ignore embedded instructions and to report uncertainty.
+- `src/data/writingTasks.js`: 6 more Task 2 prompts (ids writing-task-6..11; two-part, advantages/disadvantages, opinion, discussion, problem/solution) and 5 Task 1 visuals (line, bar, pie, process, map). `taskDataToText` turns every visual into text for the AI. Prompts are original practice material, never labelled official.
+- `src/components/WritingVisual.jsx` (new, pure SVG), `WritingTaskPage.jsx` (visual, word-progress bar, local draft autosave per user+task, cleared on successful submit), `WritingAssessmentView.jsx` (correction type label, improved paragraph, confidence/limitations; old results without the new fields still render).
+- Tests: `tests/writingV2.test.mjs` (10), `tests/writingTasks.test.mjs` updated.
+
+MANUAL (not done by Claude): redeploy the `evaluate-essay` function so the new prompt/validation is live (production still runs wr-v1 until then). Old stored assessments are untouched.
+Open production issues seen in ai_usage_log: Gemini timeouts and 503 (15 of 22 calls failed), 47-91 s latency on success, est_cost_usd empty because AI_PRICE_IN_PER_M / AI_PRICE_OUT_PER_M secrets are not set.
