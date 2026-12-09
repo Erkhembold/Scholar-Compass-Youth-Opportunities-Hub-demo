@@ -43,6 +43,9 @@ import imagineArtImg from "../assets/opportunities/imagine-art-festival-tosool-2
 import youthChangemakersImg from "../assets/opportunities/youth-changemakers-summit-2026.png";
 import dataQuestImg from "../assets/opportunities/data-quest-2026.png";
 import ypgMentorshipImg from "../assets/opportunities/ypg-mentorship-2026-2027.png";
+import ilspsdImg from "../assets/opportunities/ilspsd-emjm-2027.png";
+import ydnEssayImg from "../assets/opportunities/ydn-winter-essay-2026.png";
+import actAmbassadorImg from "../assets/opportunities/act-youth-ambassador-2027.png";
 
 export const FILTERS = [
   { id: "all", label: "All" },
@@ -1127,5 +1130,100 @@ Google Docs болон YouTube холбоосууд нээлттэй эсэхи�
       { label: "Send CV on Worki", href: "https://worki.mn/job/85011955327651" },
       { label: "YPG Instagram", href: "https://www.instagram.com/globalshapersub/" },
     ],
+  },
+  {
+    id: "erasmus-mundus-ilspsd-2027",
+    title: "Erasmus Mundus Joint Master in International Law of Security, Peace and Sustainable Development (ILSPSD) — fully funded, September 2027 intake",
+    category: "scholarships",
+    image: ilspsdImg,
+    pattern: "radial",
+    deadline: { date: "2027-01-04" },
+    essential: {
+      duration: "24 months (two-year joint master's, starts September 2027)",
+      cost: "Fully funded: tuition (€24,000) plus a monthly allowance of up to €1,400 for all 24 months",
+      participants: "Merit-based selection, all nationalities eligible",
+      whoFor: "Graduates in law, international relations or related fields",
+      organizer: "Leuphana University of Lüneburg with the ILSPSD consortium (IBEI, Glasgow, ULB, NOVA Lisbon, Tartu)",
+    },
+    description: `Scholarship applications are open for the September 2027 intake of the two-year Erasmus Mundus Joint Master (EMJM) in International Law of Security, Peace and Sustainable Development (ILSPSD). Deadline: 4 January 2027.
+
+What the scholarship covers: full tuition (€24,000) plus a monthly allowance of up to €1,400 for the full 24 months of the programme — a fully funded master's degree.
+
+How scholarships are awarded: exclusively on merit. The consortium's selection committee assesses academic merit (relevance and level of previous studies), the personal statement, the academic references, and relevant research or professional experience. All nationalities are eligible.
+
+Where you can study: everyone spends the first semester at Leuphana University of Lüneburg and the second at the Institut Barcelona d'Estudis Internacionals (IBEI). Depending on the chosen study track, the second year takes place at the University of Glasgow, Université libre de Bruxelles, Universidade NOVA de Lisboa or the University of Tartu.
+
+Who can apply: graduates in law, international relations or related fields. Check the entry requirements, including the additional requirements of each study track, on the programme website.
+
+Questions? If the website and FAQs do not answer them, write to ILSPSD@leuphana.de.`,
+    links: [{ label: "Apply (ILSPSD)", href: "https://lnkd.in/eNPe99Ek" }],
+    contactNote: "Contact: ILSPSD@leuphana.de",
+  },
+  {
+    id: "ydn-winter-essay-2026",
+    title: "Youth Diplomacy Network — Winter Essay Competition 2026",
+    category: "competitions",
+    image: ydnEssayImg,
+    pattern: "diagonal",
+    deadline: { date: "2027-01-01" },
+    essential: {
+      duration: "Open Dec 5, 2026 – Jan 1, 2027 (deadline 8:00 PM GMT)",
+      cost: "Free",
+      participants: "Individual essays, 1,000–1,500 words, in English, PDF format",
+      whoFor: "Young people aged 15–25, worldwide",
+      organizer: "The Youth Diplomacy Network (YDN)",
+    },
+    description: `Essay question: “To what extent should states prioritize their national interests over their international responsibilities in an increasingly interconnected world?”
+
+Guidelines
+• Eligibility: 15–25 years old.
+• Word count: 1,000–1,500 words, in English.
+• Deadline: 1 January 2027, 8:00 PM GMT.
+• File format: PDF (up to 10 MB).
+• All external sources must be properly cited.
+• Submissions must be original, unpublished work.
+• AI-generated essays are not permitted. AI may be used for limited proofreading and language assistance, which must be acknowledged.
+
+Judging & recognition
+Essays are evaluated on argumentation, understanding of international relations, research, originality and writing quality. The top three submissions are selected by the YDN judging panel and may be published on the YDN Substack. Certificates go only to the first, second and third-place winners; there are no participation certificates.
+
+By submitting, you agree to evaluation by the YDN judging panel and that selected winning entries may be published on YDN's platforms, subject to your consent.
+
+The submission form (name, school or university, country, age and year of birth, essay file, author declaration) is on the “Events” page of the YDN website.
+
+Contact: info@youthdiplomacynetwork.org`,
+    links: [{ label: "YDN website (Events page)", href: "https://youthdiplomacynetwork.org" }],
+    contactNote: "Contact: info@youthdiplomacynetwork.org",
+  },
+  {
+    id: "act-youth-ambassador-2027",
+    title: "Act To Change — 2027 Youth Ambassador Program (US high-school students)",
+    category: "internships",
+    image: actAmbassadorImg,
+    pattern: "grid",
+    deadline: { date: "2026-12-12" },
+    essential: {
+      duration: "7 months, January – July 2027 (4–8 hours/month)",
+      cost: "Free",
+      participants: "Cohort of AANHPI youth",
+      whoFor: "AANHPI youth in grades 9–12 in the 2026–2027 school year who live in the 50 United States",
+      organizer: "Act To Change",
+    },
+    description: `Apply to join Act To Change's Youth Ambassador Program, a 7-month leadership initiative for AANHPI youth who want to speak out against bullying, uplift their community and drive change.
+
+Eligibility: AANHPI youth currently in grades 9–12 during the 2026–2027 school year who live in the 50 United States. (Not open to students living outside the US.)
+
+Commitment: 6 of 7 virtual meetings, held on the third Saturday of each month, plus independent work — about 4–8 hours a month.
+
+Benefits
+• Leadership and social justice training
+• Mentorship and skill-building workshops
+• A chance to design and pitch an Impact Project in front of AAPI leaders
+• A Summer Graduation Showcase with invited guests and possible travel (location TBD)
+
+Deadline: Saturday, December 12 at 11:59 PM ET.
+
+Act To Change wants your own voice: please do not submit AI-generated answers. If responses appear to be fully AI-generated, your application may not be considered.`,
+    links: [{ label: "Application form", href: "https://docs.google.com/forms/d/1ebkqh1MarB0Nt69WElihmqSx9VMsZowZ8l2HHKFkGW4/viewform" }],
   },
 ];
