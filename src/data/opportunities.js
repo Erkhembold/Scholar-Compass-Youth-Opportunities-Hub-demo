@@ -35,7 +35,6 @@ import wcsFieldAssistantImg from "../assets/opportunities/wcs-field-assistant.pn
 import arcEduTeenResearcherImg from "../assets/opportunities/arc-edu-teen-researcher.png";
 import artGalleryPaintingCourseImg from "../assets/opportunities/mongolian-art-gallery-painting-course.png";
 import seanAcademyVolunteerImg from "../assets/opportunities/sean-academy-volunteer-english-teacher.png";
-import ilspsdErasmusImg from "../assets/opportunities/ilspsd-erasmus-mundus-2027.png";
 import teenHuraldaiImg from "../assets/opportunities/teen-huraldai-2026.png";
 import irimResearcherImg from "../assets/opportunities/irim-student-researcher-2026.png";
 import japanYouthSummitImg from "../assets/opportunities/japan-youth-summit-2027.png";
@@ -852,39 +851,6 @@ Recommendation letter
     links: [
       { label: "Register", href: "https://hurteemj.github.io/.mn" },
       { label: "Instagram", href: "https://www.instagram.com/sean.english.academy/" },
-    ],
-  },
-  {
-    id: "ilspsd-erasmus-mundus-joint-master-2027",
-    title:
-      "Erasmus Mundus Joint Master — International Law of Security, Peace and Sustainable Development (ILSPSD), September 2027 intake",
-    category: "scholarships",
-    image: ilspsdErasmusImg,
-    pattern: "radial",
-    deadline: { label: "Applications open — see programme website for dates", archiveDate: "2026-11-21" },
-    essential: {
-      duration: "2-year joint master's programme (entry September 2027)",
-      cost: "Erasmus Mundus scholarship applications included",
-      participants: "Not specified",
-      whoFor: "Prospective master's students interested in law, security, peace and sustainability",
-      organizer: "ILSPSD consortium (Leuphana, IBEI Barcelona + Glasgow / ULB / NOVA Lisbon / Tartu)",
-    },
-    description: `Applications for entry to the ILSPSD programme in September 2027, including Erasmus Mundus Scholarship applications, are now open!
-
-Study at Leuphana in semester 1, IBEI Barcelona in semester 2, and your choice of a third, world-class university in year two:
-
-󠁧󠁢󠁳󠁣󠁴󠁿 University of Glasgow — focus on International Law and International Security
-Université libre de Bruxelles — focus on Security and Conflict
-Universidade NOVA de Lisboa — focus on Globalization, Law and Security
-University of Tartu — focus on International Law and Human Rights
-
-With its focus on the nexus of law, security, peace and sustainability, ILSPSD equips you to address the defining challenges of the 21st century — and to become part of the solutions shaping our global future.
-
-Visit the ILSPSD website for all the information you need to know about the programme.
-
-#ILSPSD #ErasmusMundus #EMJM #InternationalMasters`,
-    links: [
-      { label: "Programme website", href: "https://master-international-law-erasmusmundus.eu/" },
     ],
   },
   {
