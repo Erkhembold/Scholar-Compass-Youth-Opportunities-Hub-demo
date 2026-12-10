@@ -43,6 +43,7 @@ import imagineArtImg from "../assets/opportunities/imagine-art-festival-tosool-2
 import youthChangemakersImg from "../assets/opportunities/youth-changemakers-summit-2026.png";
 import dataQuestImg from "../assets/opportunities/data-quest-2026.png";
 import ypgMentorshipImg from "../assets/opportunities/ypg-mentorship-2026-2027.png";
+import mind4youthImg from "../assets/opportunities/mind4youth-internship.png";
 import ilspsdImg from "../assets/opportunities/ilspsd-emjm-2027.png";
 import ydnEssayImg from "../assets/opportunities/ydn-winter-essay-2026.png";
 import actAmbassadorImg from "../assets/opportunities/act-youth-ambassador-2027.png";
@@ -1225,5 +1226,33 @@ Deadline: Saturday, December 12 at 11:59 PM ET.
 
 Act To Change wants your own voice: please do not submit AI-generated answers. If responses appear to be fully AI-generated, your application may not be considered.`,
     links: [{ label: "Application form", href: "https://docs.google.com/forms/d/1ebkqh1MarB0Nt69WElihmqSx9VMsZowZ8l2HHKFkGW4/viewform" }],
+  },
+  {
+    id: "mind4youth-marketing-editorial-intern",
+    title: "Mind4Youth — Marketing / Editorial Internship (mental health awareness)",
+    category: "internships",
+    image: mind4youthImg,
+    pattern: "dots",
+    essential: {
+      duration: "Not specified (projects and assignments)",
+      cost: "Free to apply · no deadline announced (applications open now)",
+      participants: "Not specified",
+      whoFor: "High school or university students with a passion for mental health advocacy (no experience needed)",
+      organizer: "Mind4Youth",
+    },
+    description: `Mind4Youth is looking for a passionate Marketing / Editorial Intern. If you love writing, design or social media and want to help spread mental health awareness to youth around the world, this is for you.
+
+To apply, you must:
+• Attend a high school or university
+• Be able to commit time to projects and assignments
+• Have a passion for mental health advocacy (no experience needed)
+
+How to apply: fill out the application at bit.ly/m4yintern. Learn more at mind4youth.com/student-internship.
+
+Results are sent out 2 weeks after you apply. No application deadline was announced, so apply early.`,
+    links: [
+      { label: "Apply (bit.ly/m4yintern)", href: "https://bit.ly/m4yintern" },
+      { label: "Learn more", href: "https://mind4youth.com/student-internship" },
+    ],
   },
 ];
