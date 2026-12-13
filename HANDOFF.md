@@ -1224,3 +1224,6 @@ Changed:
 
 MANUAL (not done by Claude): redeploy the `evaluate-essay` function so the new prompt/validation is live (production still runs wr-v1 until then). Old stored assessments are untouched.
 Open production issues seen in ai_usage_log: Gemini timeouts and 503 (15 of 22 calls failed), 47-91 s latency on success, est_cost_usd empty because AI_PRICE_IN_PER_M / AI_PRICE_OUT_PER_M secrets are not set.
+
+## Two more opportunities (Dec 13, 2026)
+Appended to `data/opportunities.js`: (1) **Mongol Ecology Center Winter Internship 2027** (`internships`, deadline 2026-12-20 23:00 UB time, starts Jan 4, 2027, grades 9-12, in-person only), (2) **Oxford University Press Mongolia Project Competition 2027 - Voice for Gender Equality** (`competitions`, deadline date set to the 2027-03-05 progress-report date; final Mar 27). Thumbnails in `assets/opportunities/` (`mec-winter-internship-2027.png`, `oxford-project-competition-2027.png`). The Oxford poster image is low-resolution: the phone number cut off after 75776375 was omitted, and the 2027-03-05 line was read as "team project materials due" - verify against the original. No SQL.

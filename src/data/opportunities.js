@@ -46,6 +46,8 @@ import mind4youthImg from "../assets/opportunities/mind4youth-internship.png";
 import ilspsdImg from "../assets/opportunities/ilspsd-emjm-2027.png";
 import ydnEssayImg from "../assets/opportunities/ydn-winter-essay-2026.png";
 import actAmbassadorImg from "../assets/opportunities/act-youth-ambassador-2027.png";
+import mecWinterImg from "../assets/opportunities/mec-winter-internship-2027.png";
+import oxfordProjectImg from "../assets/opportunities/oxford-project-competition-2027.png";
 
 export const FILTERS = [
   { id: "all", label: "All" },
@@ -1220,5 +1222,75 @@ Results are sent out 2 weeks after you apply. No application deadline was announ
       { label: "Apply (bit.ly/m4yintern)", href: "https://bit.ly/m4yintern" },
       { label: "Learn more", href: "https://mind4youth.com/student-internship" },
     ],
+  },
+  {
+    id: "mec-winter-internship-2027",
+    title: "Монгол Экологи Төв — 2027 оны эхний хөтөлбөр болох Өвлийн дадлага",
+    category: "internships",
+    image: mecWinterImg,
+    pattern: "dots",
+    deadline: { date: "2026-12-20", time: "23:00" },
+    essential: {
+      duration: "4 weeks, starting Jan 4, 2027 (about 10 hours per week)",
+      cost: "Free · in-person at the office (remote not possible)",
+      participants: "Not specified",
+      whoFor: "Students in grades 9–12 with written and spoken English and Mongolian, punctual and able to work in a team",
+      organizer: "Mongol Ecology Center, Youth Sustainability Corps (YSC), with EU support",
+    },
+    description: `2027 ОНЫ ЭХНИЙ ХӨТӨЛБӨР БОЛОХ ӨВЛИЙН ДАДЛАГА ЗАРЛАГДЛАА
+
+Дадлагажигч нь тухайн хугацаанд байгууллагын өдөр тутмын үйл ажиллагаанд дэмжлэг үзүүлж, хэрэгжүүлдэг 4 хөтөлбөрт гар бие оролцож, туслахаас гадна байгаль орчны хамгааллын хүрээнд мэдлэг, туршлагууд хуримтлуулах юм. Өвлийн дадлага 2027 оны 1-р сарын 4-нөөс эхлэнэ.
+
+Тавигдах шаардлага:
+• Биечлэн оффис дээр ирж дадлага хийх (зайнаас боломжгүй)
+• Англи болон Монгол хэлний бичгийн болон ярианы чадвартай
+• Цаг баримтлах, багаар ажиллах чадвартай
+• 9-12 дугаар ангийн суралцагч байх
+• Дадлага хийх хугацаа: 4 долоо хоног
+• 7 хоногт +10 цаг дадлагажих боломжтой байх
+
+Бүртгэлийн хаагдах хугацаа: 2026 оны 12-р сарын 20-ны 23:00 цагт (Улаанбаатар хотын цагаар)
+
+BIO хэсэгт байрлах холбоосоор бүртгэлээ илгээгээрэй.`,
+    links: [{ label: "Mongol Ecology Center on Instagram", href: "https://www.instagram.com/mongolecologycenter/" }],
+    contactNote: "Registration link is in the Mongol Ecology Center Instagram bio (@mongolecologycenter).",
+  },
+  {
+    id: "oxford-project-competition-2027-mongolia",
+    title: "Oxford University Press Mongolia — PROJECT COMPETITION 2027 (Voice for Gender Equality)",
+    category: "competitions",
+    image: oxfordProjectImg,
+    pattern: "grid",
+    deadline: { date: "2027-03-05" },
+    essential: {
+      duration: "Nov 2, 2026 – Mar 27, 2027 (final round Mar 27)",
+      cost: "Free",
+      participants: "Teams of 4 students (grades 10–12) plus an advising teacher",
+      whoFor: "Grade 10–12 students at schools that use Oxford English programmes",
+      organizer: "Oxford University Press Mongolia",
+    },
+    description: `"PROJECT COMPETITION 2027 – MONGOLIA" уралдаан
+
+Oxford University Press Mongolia нь Оксфордын англи хэлний хөтөлбөр хэрэгжүүлдэг сургуулиудын ахлах ангийн 10–12 дугаар ангийн сурагчдад зориулан уралдааныг 6 дахь жилдээ зохион байгуулж байна.
+
+Зорилго: НҮБ-ын "Тогтвортой хөгжил – 2030" хөтөлбөрийн "Жендэрийн эрх тэгш байдал" (SDG 5) зорилтын хүрээнд "Voice for Gender Equality" сэдвээр асуудлыг тодорхойлж, судалгаа хийж, бодит шийдэл боловсруулж, түүнийг танилцуулах.
+
+Оролцогчид: хөтөлбөр хэрэгжүүлэгч сургуулиудын ахлах ангийн 10–12-р ангийн 4 сурагч 1 баг болж, зөвлөх багшийн хамт оролцоно.
+
+Хугацаа:
+• 2026.11.02 — Уралдааны чиглүүлэг танилцуулна
+• 2027.03.05 — Багийн төслийн материал илгээх
+• 2027.03.27 — Эцсийн шалгаруулалт, ялагчдыг тодруулна
+
+Үе шат:
+1. Чиглүүлэг танилцуулах — оролцогч сурагч, зөвлөх багш нарт цахимаар чиглүүлэг, танилцуулга хийнэ.
+2. Төслийн бэлтгэл, хэрэгжилт — төслийн зорилго, хамрах хүрээг тодорхойлох; үйл ажиллагааг төлөвлөх, хуваарь гаргах; төслөө хэрэгжүүлэх; үр дүнг үнэлэх; тайлан боловсруулах.
+3. Тайлан, илтгэл — сургууль тус бүр 1 шилдэг багаа шалгаруулж төслийн явцын тайланг 2027 оны 3-р сарын 5-ны дотор Oxford University Press Mongolia-д илгээнэ. Эцсийн шалгаруулалт 3-р сарын 27-нд болно. Шалгарсан багууд илтгэлээ info@uiie.edu.mn хаягаар илгээнэ. Баг 5–7 минутын илтгэл тавих ба багийн гишүүн бүр оролцоно. Шилдэг гурван баг шалгарна.
+
+Шагнал: 1-3-р байр — сурах бичгийн багц, сертификат болон гарын бэлэг. Зөвлөх багшид Oxford толь бичиг, сертификат.
+
+Холбоо барих: info@uiie.edu.mn · утас 75776375 · Орчлон Комплекс оффис барилга, 307 тоот, 3 давхар, Баянзүрх дүүрэг, Улаанбаатар.`,
+    links: [],
+    contactNote: "Contact: info@uiie.edu.mn · 75776375. Teams enter through their school's Oxford programme coordinator.",
   },
 ];
