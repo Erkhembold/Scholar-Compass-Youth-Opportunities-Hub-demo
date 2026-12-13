@@ -1061,7 +1061,7 @@ Deadline: 11 October 2026
     category: "internships",
     image: ypgMentorshipImg,
     pattern: "radial",
-    deadline: { date: "2026-11-30", time: "23:59" },
+    deadline: { date: "2026-12-14", time: "23:59" },
     essential: {
       duration: "1 year (11th year of the programme, running since 2015)",
       cost: "Free",
@@ -1076,7 +1076,7 @@ Deadline: 11 October 2026
 ✔️ 30 хүртэлх настай (1996.01.01-нээс хойш төрсөн)
 ✔️ 2 ба түүнээс дээш жилийн ажлын туршлагатай байх
 
-Өргөдөл хүлээн авах хугацаа: 2026.11.30-ны 23:59 хүртэл
+Өргөдөл хүлээн авах хугацаа: 2026.12.14-ны 23:59 хүртэл
 
 Өргөдөл гаргах заавар:
 

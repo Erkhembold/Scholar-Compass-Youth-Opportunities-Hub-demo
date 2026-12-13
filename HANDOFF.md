@@ -1227,3 +1227,5 @@ Open production issues seen in ai_usage_log: Gemini timeouts and 503 (15 of 22 c
 
 ## Two more opportunities (Dec 13, 2026)
 Appended to `data/opportunities.js`: (1) **Mongol Ecology Center Winter Internship 2027** (`internships`, deadline 2026-12-20 23:00 UB time, starts Jan 4, 2027, grades 9-12, in-person only), (2) **Oxford University Press Mongolia Project Competition 2027 - Voice for Gender Equality** (`competitions`, deadline date set to the 2027-03-05 progress-report date; final Mar 27). Thumbnails in `assets/opportunities/` (`mec-winter-internship-2027.png`, `oxford-project-competition-2027.png`). The Oxford poster image is low-resolution: the phone number cut off after 75776375 was omitted, and the 2027-03-05 line was read as "team project materials due" - verify against the original. No SQL.
+
+YPG mentorship deadline extended from 2026-11-30 to 2026-12-14 23:59 (Dec 13, 2026, per user).
