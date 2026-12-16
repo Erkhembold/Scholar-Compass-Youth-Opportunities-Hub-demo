@@ -48,6 +48,9 @@ import ydnEssayImg from "../assets/opportunities/ydn-winter-essay-2026.png";
 import actAmbassadorImg from "../assets/opportunities/act-youth-ambassador-2027.png";
 import mecWinterImg from "../assets/opportunities/mec-winter-internship-2027.png";
 import oxfordProjectImg from "../assets/opportunities/oxford-project-competition-2027.png";
+import lpydcImg from "../assets/opportunities/learning-planet-ydc-2026-2027.png";
+import riseErdenetImg from "../assets/opportunities/rise-erdenet-ambassador.png";
+import taiwanIcdfImg from "../assets/opportunities/taiwan-icdf-scholarship-2027.png";
 
 export const FILTERS = [
   { id: "all", label: "All" },
@@ -1292,5 +1295,101 @@ Oxford University Press Mongolia нь Оксфордын англи хэлний
 Холбоо барих: info@uiie.edu.mn · утас 75776375 · Орчлон Комплекс оффис барилга, 307 тоот, 3 давхар, Баянзүрх дүүрэг, Улаанбаатар.`,
     links: [],
     contactNote: "Contact: info@uiie.edu.mn · 75776375. Teams enter through their school's Oxford programme coordinator.",
+  },
+  {
+    id: "learning-planet-youth-design-challenge-2026-2027",
+    title: "Learning Planet Youth Design Challenge 2026–2027 — олон улсын хөтөлбөр",
+    category: "events",
+    image: lpydcImg,
+    pattern: "radial",
+    deadline: { date: "2027-01-07" },
+    essential: {
+      duration: "2026–2027 programme year",
+      cost: "Free to apply · selected participants can receive up to $1,000 in project funding",
+      participants: "Not specified",
+      whoFor: "Young people aged 15–26 running real projects on peace and democracy, mental health, or environment and climate change",
+      organizer: "Learning Planet Institute (UN University research centre partner); post translated by the UN Association of Mongolia",
+    },
+    description: `“LEARNING PLANET YOUTH DESIGN CHALLENGE” ОЛОН УЛСЫН ХӨТӨЛБӨР ӨРГӨДӨЛ АВЧ БАЙНА
+
+Нийгэмд эерэг өөрчлөлт авчрах төслийн санаагаа бодит болгож, дараагийн шатанд гаргахад бэлэн үү?
+
+“Learning Planet Youth Design Challenge” хөтөлбөрийн 2026-2027 оны элсэлт явагдаж байна. Энэхүү хөтөлбөрийг НҮБ-ын Их сургуулийн судалгааны төвийн үүрэг гүйцэтгэгч “Learning Planet Institute”-ээс санаачлан хэрэгжүүлж буй юм.
+
+Хэрэв та 15-26 настай, Энх тайван ба ардчилал, Сэтгэцийн эрүүл мэнд, Байгаль орчин ба уур амьсгалын өөрчлөлт гэсэн чиглэлээр бодит үйл ажиллагаа, санаачилга хэрэгжүүлдэг бол энэхүү хөтөлбөрт шалгарснаар танд дараах боломжууд нээгдэнэ:
+• Нийгмийн энтрепренершипийн практик сургалтад хамрагдах
+• Олон улсын салбарын тэргүүлэх мэргэжилтнүүдээс менторшип, зөвлөгөө авах
+• Дэлхийн 100 гаруй орны нийгмийн өөрчлөлтийг манлайлагч залуустай туршлага, мэдлэгээ солилцох
+• Хэрэгжүүлж буй төсөл, хөтөлбөрөө олон улсад таниулж, хүлээн зөвшөөрүүлэх
+• Хөтөлбөрт шалгарсан оролцогчид 1,000 ам.доллар хүртэлх төслийн санхүүжилт авах боломжтой
+
+Өргөдлийг 2027 оны 01 сарын 07-ныг хүртэл хүлээн авна.
+
+Жич: Тус хөтөлбөрийн зарыг НҮБ-ын Нийгэмлэг орчуулан хүргэж байгаа болно.`,
+    links: [{ label: "Programme page and application", href: "https://www.learningplanetinstitute.org/en/programs/lp-ydc/" }],
+  },
+  {
+    id: "rise-erdenet-ambassador-2026",
+    title: "RISE Erdenet — Ambassador шинэ элсэлт (ХААН Банк × ЦойлогсоZ)",
+    category: "internships",
+    image: riseErdenetImg,
+    pattern: "dots",
+    essential: {
+      duration: "Not specified",
+      cost: "Free · no deadline announced (applications open now)",
+      participants: "Ambassador team",
+      whoFor: "Active, creative, leadership-minded students and youth in Erdenet city",
+      organizer: "RISE student development programme — ХААН Банк with the ЦойлогсоZ community",
+    },
+    description: `RISE ERDENET | AMBASSADOR ШИНЭ ЭЛСЭЛТ
+
+Эрдэнэт хотын идэвхтэй, бүтээлч, манлайлагч залуусыг RISE Ambassador багт урьж байна!
+
+ХААН Банк болон ЦойлогсоZ коммьюнитигийн хамтран хэрэгжүүлж буй RISE оюутны хөгжлийн хөтөлбөр нь Эрдэнэт хотын оюутан залуусыг хөгжлийн шинэ боломж, үнэ цэнтэй хүрээлэл, хэрэгцээт ур чадвартай холбох зорилгоор Ambassador багийнхаа шинэ элсэлтийг зарлаж байна.
+
+RISE Ambassador болсноор:
+• Өөр өөр мэргэжлийн оюутнуудтай танилцаж, хүрээллээ тэлнэ.
+• Багаар ажиллах, манлайлах, харилцааны ур чадвараа хөгжүүлнэ.
+• Оюутнуудад тулгамдаж буй асуудлыг тодорхойлж, шийдэл санаачлан хэрэгжүүлнэ.
+• Эвент, төсөл, хөтөлбөрүүдийг хамтран зохион байгуулна.
+• Үе тэнгийн залуустаа эерэгээр нөлөөлж, бодит өөрчлөлтийг бүтээнэ.
+
+Бид зөвхөн идэвхтэй оролцогчдыг бус, асуудлыг олж хардаг, шийдэл санаачилдаг, хамтдаа хэрэгжүүлдэг залуусын нэгдлийг бий болгохыг зорьж байна.
+
+Бүртгүүлэх холбоос: Bio хэсэгт байгаа.`,
+    links: [{ label: "Registration form", href: "https://forms.gle/kf6SMqgHQdjjXEcE8" }],
+  },
+  {
+    id: "taiwan-icdf-scholarship-2027-mongolia",
+    title: "2027 TaiwanICDF Scholarship — Mongolian students (master's and doctoral)",
+    category: "scholarships",
+    image: taiwanIcdfImg,
+    pattern: "grid",
+    deadline: { date: "2027-03-15" },
+    essential: {
+      duration: "Master's and doctoral programmes (length varies by programme)",
+      cost: "Scholarship · coverage details not given in the announcement",
+      participants: "21 participating universities",
+      whoFor: "Outstanding students from Mongolia applying for English-taught master's or doctoral programmes in Taiwan",
+      organizer: "TaiwanICDF, announced by Taiwan in Mongolia",
+    },
+    description: `2027 TaiwanICDF Scholarship for Mongolian students
+
+2027 TaiwanICDF Scholarship now open for applications; outstanding students from Mongolia are welcome to apply.
+
+Online applications for the 2027 TaiwanICDF Scholarship are open from December 1, 2026, to March 15, 2027. A total of 21 universities are participating, offering master's and doctoral programs, all taught in English.
+
+Applicants must register on the TaiwanICDF website by March 15, 2027. In the meantime, they should apply to eligible universities and degree programs on their own.
+
+Монгол орчуулга:
+2027 оны TaiwanICDF-ийн тэтгэлэгт хөтөлбөр Монгол оюутнуудад зориулан өргөдөл хүлээн авч байна. Монгол Улсын шилдэг оюутнуудыг өргөдөл илгээхийг урьж байна.
+
+2027 оны TaiwanICDF-ийн тэтгэлгийн онлайн өргөдлийг 2026 оны 12-р сарын 1-ээс 2027 оны 3-р сарын 15-ныг хүртэл хүлээн авна. Нийт 21 их сургууль хамрагдах бөгөөд бүгд англи хэлээр заадаг магистр, докторын хөтөлбөрүүдийг санал болгож байна.
+
+Өргөдөл гаргагчид 2027 оны 3-р сарын 15-ны дотор TaiwanICDF-ийн вэбсайт дээр бүртгүүлэх ёстой. Үүний зэрэгцээ тэтгэлэгт хамрагдах боломжтой их сургууль болон зэргийн хөтөлбөрүүдэд өөрсдөө бие даан өргөдөл гаргах шаардлагатай.
+
+Эх сурвалж: Taiwan in Mongolia (Facebook)`,
+    links: [],
+    contactNote: "Register on the TaiwanICDF website (the link was not included in the announcement; see the Taiwan in Mongolia Facebook page).",
   },
 ];
