@@ -1388,8 +1388,11 @@ Applicants must register on the TaiwanICDF website by March 15, 2027. In the mea
 
 Өргөдөл гаргагчид 2027 оны 3-р сарын 15-ны дотор TaiwanICDF-ийн вэбсайт дээр бүртгүүлэх ёстой. Үүний зэрэгцээ тэтгэлэгт хамрагдах боломжтой их сургууль болон зэргийн хөтөлбөрүүдэд өөрсдөө бие даан өргөдөл гаргах шаардлагатай.
 
-Эх сурвалж: Taiwan in Mongolia (Facebook)`,
-    links: [],
-    contactNote: "Register on the TaiwanICDF website (the link was not included in the announcement; see the Taiwan in Mongolia Facebook page).",
+Эх сурвалж: Taiwan in Mongolia (ROC Taiwan Mongolia office)`,
+    links: [
+      { label: "Taiwan in Mongolia (ROC Taiwan Mongolia office) announcements", href: "https://www.roc-taiwan.org/mn/cat/70.html" },
+      { label: "TaiwanICDF official website", href: "https://www.icdf.org.tw" },
+    ],
+    contactNote: "Register on the TaiwanICDF website by March 15, 2027 and apply to the participating universities separately.",
   },
 ];
