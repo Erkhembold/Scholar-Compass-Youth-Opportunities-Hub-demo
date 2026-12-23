@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { useLanguage } from "../context/LanguageContext.jsx";
 import { useAuth } from "../context/AuthContext.jsx";
+import { hasPitchResume, PITCH_HASH } from "../utils/pitchCompetition.js";
 
 const initialForm = {
   name: "",
@@ -58,7 +59,7 @@ export default function SignInPage() {
           "Almost there — check your email to confirm your account before signing in."
         );
       } else {
-        window.location.hash = "#/";
+        window.location.hash = hasPitchResume() ? PITCH_HASH : "#/";
       }
       return;
     }
@@ -69,7 +70,7 @@ export default function SignInPage() {
       setError(signInError);
       return;
     }
-    window.location.hash = "#/";
+    window.location.hash = hasPitchResume() ? PITCH_HASH : "#/";
   }
 
   if (user) {

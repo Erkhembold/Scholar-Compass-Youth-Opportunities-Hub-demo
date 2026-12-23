@@ -39,6 +39,8 @@ import SatReadingLesson01Page from "./pages/SatReadingLesson01Page.jsx";
 import SatWritingLesson01Page from "./pages/SatWritingLesson01Page.jsx";
 import SatWritingLesson02Page from "./pages/SatWritingLesson02Page.jsx";
 import { useRoute } from "./router.js";
+import PitchCompetitionPage from "./pages/PitchCompetitionPage.jsx";
+import { hasPitchResume, PITCH_HASH } from "./utils/pitchCompetition.js";
 import { useAuth } from "./context/AuthContext.jsx";
 
 // Loaded on demand: these pull in KaTeX (math rendering), which the rest of the
@@ -49,6 +51,14 @@ const SatMathChallengePage = lazy(() => import("./pages/SatMathChallengePage.jsx
 export default function App() {
   const route = useRoute();
   const { user, profile, loading, profileLoading } = useAuth();
+
+  // Pitch competition: someone pressed Submit while signed out. Once they are
+  // signed in (email, Google, or after confirming their email) send them back.
+  useEffect(() => {
+    if (user && hasPitchResume() && route.name !== "pitch") {
+      window.location.hash = PITCH_HASH;
+    }
+  }, [user, route.name]);
 
   // Scroll to top on every route change, except when the URL still carries
   // an in-page anchor (e.g. "#notify") meant for the homepage — that case
@@ -73,7 +83,9 @@ export default function App() {
   }, [route]);
 
   let page;
-  if (route.name === "category") {
+  if (route.name === "pitch") {
+    page = <PitchCompetitionPage />;
+  } else if (route.name === "category") {
     page = <CategoryPage category={route.category} />;
   } else if (route.name === "opportunity") {
     page = <OpportunityDetailPage id={route.id} />;

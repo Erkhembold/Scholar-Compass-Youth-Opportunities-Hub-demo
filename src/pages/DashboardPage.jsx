@@ -1,3 +1,4 @@
+import PitchCompetitionSection from "../components/PitchCompetitionSection.jsx";
 import { useAuth } from "../context/AuthContext.jsx";
 import { useLanguage } from "../context/LanguageContext.jsx";
 import LevelCard from "../components/LevelCard.jsx";
@@ -34,6 +35,7 @@ export default function DashboardPage() {
           </div>
         </div>
       </section>
+      <PitchCompetitionSection />
       <section className="section dashboard dashboard--secondary">
         <div className="section__inner">
           <div className="dashboard__layout dashboard__layout--home">

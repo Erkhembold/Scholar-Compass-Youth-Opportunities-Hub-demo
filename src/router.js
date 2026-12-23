@@ -9,6 +9,9 @@ function parseHash(hash) {
 
   const parts = clean.split("/").filter(Boolean);
 
+  if (parts[0] === "pitch") {
+    return { name: "pitch" };
+  }
   if (parts[0] === "category" && parts[1]) {
     return { name: "category", category: parts[1] };
   }
