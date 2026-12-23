@@ -27,6 +27,8 @@ export const PRIZES = [
   { place: "2nd place", amount: "35,000\u20ae" },
   { place: "3rd place", amount: "25,000\u20ae" },
 ];
+export const RESEARCH_CONSENT_TEXT =
+  "I allow ScholarCompass to use my pitch, with my name and contact details removed, for research and to improve its scholarship tools.";
 export const PRIZE_EXTRAS = "Plus verified digital certificates and perks";
 
 // The four acceptances. Keys are stored in competition_submissions.terms_items.
@@ -231,6 +233,30 @@ export function clearPitchResume() {
   }
 }
 
+// Ticked boxes survive the page re-rendering after sign-in (sessionStorage,
+// only kept while the resume marker is set).
+const UI_KEY = "sc:pitch-ui:v1";
+export function savePitchUi(terms, research) {
+  try {
+    window.sessionStorage.setItem(UI_KEY, JSON.stringify({ terms, research: !!research }));
+  } catch (e) {
+    // ignore
+  }
+}
+export function loadPitchUi() {
+  try {
+    const raw = window.sessionStorage.getItem(UI_KEY);
+    window.sessionStorage.removeItem(UI_KEY);
+    if (!raw) return null;
+    const v = JSON.parse(raw);
+    const terms = emptyTerms();
+    for (const k of Object.keys(terms)) terms[k] = v?.terms?.[k] === true;
+    return { terms, research: v?.research === true };
+  } catch (e) {
+    return null;
+  }
+}
+
 export const PITCH_HASH = "#/pitch";
 
 // ---- friendly database errors ----
@@ -245,7 +271,7 @@ export function friendlyError(message) {
   if (m.includes("pitch_too_long")) return `Your pitch must be ${MAX_WORDS} words or fewer.`;
   if (m.includes("logic_check_empty")) return "Please answer the logic check in one sentence.";
   if (m.includes("logic_check_too_long")) return `Your logic check must be ${MAX_LOGIC_WORDS} words or fewer.`;
-  if (m.includes("logic_check") && m.includes("column"))
+  if ((m.includes("logic_check") || m.includes("research_consent")) && m.includes("column"))
     return "Submissions are being updated right now. Your draft is saved on this device; please try again in a few minutes.";
   if (m.includes("competition_submissions_user_id_key") || m.includes("duplicate key"))
     return "You have already submitted a pitch.";

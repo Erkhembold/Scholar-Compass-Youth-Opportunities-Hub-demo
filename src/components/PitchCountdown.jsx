@@ -28,7 +28,8 @@ export default function PitchCountdown({ deadline, loading, onSubmit, submitLabe
   if (status === "not_open") caption = t("Deadline to be announced");
   if (status === "closed") caption = t("Submissions are closed");
 
-  const disabled = status !== "open" || submitDisabled;
+  // Closed still opens the panel so an entrant can read their receipt.
+  const disabled = status === "loading" || status === "not_open" || submitDisabled;
 
   return (
     <section className="pitch-hero" aria-labelledby="pitch-title" data-testid="pitch-countdown">
@@ -50,7 +51,7 @@ export default function PitchCountdown({ deadline, loading, onSubmit, submitLabe
           onClick={onSubmit}
           disabled={disabled}
         >
-          {submitLabel || t("Submit")}
+          {submitLabel || t("Start Entry")}
         </button>
         <p className="pitch-hero__note">
           {t("Register or sign in to ScholarCompass and complete your profile before submitting.")}

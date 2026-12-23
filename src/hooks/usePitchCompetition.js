@@ -39,7 +39,7 @@ export function useCompetitionSettings() {
 
 // review_flags is deliberately not selected: students cannot read it.
 const OWN_COLUMNS =
-  "id, pitch_text, logic_check, word_count, full_name, school_name, grade_level, email_normalized, " +
+  "id, pitch_text, logic_check, research_consent, word_count, full_name, school_name, grade_level, email_normalized, " +
   "phone_normalized, terms_accepted_at, terms_version, created_at, updated_at";
 
 export function usePitchSubmission() {
@@ -67,11 +67,12 @@ export function usePitchSubmission() {
 
   // Creates the pitch, or edits it while the deadline is still open.
   const save = useCallback(
-    async (pitchText, logicCheck, terms) => {
+    async (pitchText, logicCheck, terms, researchConsent = false) => {
       if (!supabase || !userId) return { error: "Please sign in first." };
       const payload = {
         pitch_text: pitchText,
         logic_check: logicCheck,
+        research_consent: !!researchConsent,
         terms_accepted: true,
         terms_version: TERMS_VERSION,
         terms_items: terms,

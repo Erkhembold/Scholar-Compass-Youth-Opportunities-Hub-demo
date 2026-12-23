@@ -71,7 +71,7 @@ test("database error codes map to friendly text", () => {
 
 import {
   COMPETITION_DEADLINE_ISO, COMPETITION_TITLE, PITCH_PROMPT, LOGIC_PROMPT, PRIZES, MAX_LOGIC_WORDS,
-  saveLogicDraft, loadLogicDraft,
+  saveLogicDraft, loadLogicDraft, RESEARCH_CONSENT_TEXT,
 } from "../src/utils/pitchCompetition.js";
 import { readFileSync } from "node:fs";
 
@@ -109,12 +109,30 @@ test("logic check errors are friendly and the migration keeps the existing gates
   assert.match(sql, /> 30/);
 });
 
-test("the page keeps the gates: drafts, resume, profile check, four terms, receipt", () => {
-  const page = readFileSync(new URL("../src/pages/PitchCompetitionPage.jsx", import.meta.url), "utf8");
-  for (const needle of ["saveDraft", "saveLogicDraft", "markPitchResume", "missingProfileFields", "allTermsAccepted", "pitch-receipt", "Edit my pitch", "PitchBrief"]) {
-    assert.ok(page.includes(needle), needle);
+test("one page: section hosts countdown + workspace; page is just a deep link; gates kept", () => {
+  const rd = (f) => readFileSync(new URL(f, import.meta.url), "utf8");
+  const ws = rd("../src/components/PitchWorkspace.jsx");
+  for (const needle of ["saveDraft", "saveLogicDraft", "markPitchResume", "missingProfileFields", "allTermsAccepted",
+    "pitch-receipt", "Edit my pitch", "PitchAuthSheet", "ProfileCard", "research", "PITCH_PROMPT", "LOGIC_PROMPT", "MAX_LOGIC_WORDS"]) {
+    assert.ok(ws.includes(needle), needle);
   }
-  const hook = readFileSync(new URL("../src/hooks/usePitchCompetition.js", import.meta.url), "utf8");
-  assert.ok(hook.includes("logic_check") && hook.includes("TERMS_VERSION") && !/review_flags,/.test(hook.split("OWN_COLUMNS")[1].slice(0, 300)));
+  assert.ok(!/window\.location\.hash/.test(ws), "workspace must not navigate");
+  const sheet = rd("../src/components/PitchAuthSheet.jsx");
+  assert.ok(!/window\.location\.hash/.test(sheet) && sheet.includes("signInWithGoogle") && sheet.includes("signUp"));
+  const sec = rd("../src/components/PitchCompetitionSection.jsx");
+  assert.ok(sec.includes("PitchCountdown") && sec.includes("PitchWorkspace") && sec.includes("Start Entry"));
+  const page = rd("../src/pages/PitchCompetitionPage.jsx");
+  assert.ok(page.includes("PitchCompetitionSection") && page.includes("alwaysOpen"));
+  const hook = rd("../src/hooks/usePitchCompetition.js");
+  assert.ok(hook.includes("logic_check") && hook.includes("research_consent") && hook.includes("TERMS_VERSION"));
+  assert.ok(!/review_flags,/.test(hook.split("OWN_COLUMNS")[1].slice(0, 300)));
   assert.equal(TERMS_ITEMS.length, 4);
+  assert.match(RESEARCH_CONSENT_TEXT, /research/i);
+});
+
+test("migration adds the optional research_consent flag without requiring it", () => {
+  const sql = readFileSync(new URL("../supabase/winter_pitch_logic_check.sql", import.meta.url), "utf8");
+  assert.match(sql, /research_consent boolean not null default false/);
+  const code = sql.split("\n").filter((l) => !l.trim().startsWith("--")).join("\n");
+  assert.doesNotMatch(code, /raise exception 'research/);
 });

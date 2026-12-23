@@ -1,5 +1,5 @@
--- Winter '26 pitch competition: add the "logic check" answer (30 words or fewer)
--- and (re)assert the deadline. Run ONCE in the Supabase SQL editor, BEFORE the
+-- Winter '26 pitch competition: add the "logic check" answer (30 words or fewer),
+-- the optional research-consent flag, and (re)assert the deadline. Run ONCE in the Supabase SQL editor, BEFORE the
 -- matching website update goes live. Safe to run again.
 --   https://supabase.com/dashboard/project/ahcoccmcyumnvmakmlve/sql/new
 --
@@ -10,10 +10,14 @@
 alter table public.competition_submissions
   add column if not exists logic_check text not null default '';
 
+-- Optional research consent (an unticked box = false; never required).
+alter table public.competition_submissions
+  add column if not exists research_consent boolean not null default false;
+
 -- 2. Same column-level rights as pitch_text.
-grant select (logic_check) on public.competition_submissions to authenticated;
-grant insert (logic_check) on public.competition_submissions to authenticated;
-grant update (logic_check) on public.competition_submissions to authenticated;
+grant select (logic_check, research_consent) on public.competition_submissions to authenticated;
+grant insert (logic_check, research_consent) on public.competition_submissions to authenticated;
+grant update (logic_check, research_consent) on public.competition_submissions to authenticated;
 
 -- 3. Its own small guard (the existing guard function is left as it is).
 create or replace function public.competition_logic_check_guard()

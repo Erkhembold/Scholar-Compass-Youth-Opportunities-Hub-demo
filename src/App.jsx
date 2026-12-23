@@ -55,10 +55,18 @@ export default function App() {
   // Pitch competition: someone pressed Submit while signed out. Once they are
   // signed in (email, Google, or after confirming their email) send them back.
   useEffect(() => {
-    if (user && hasPitchResume() && route.name !== "pitch") {
+    // Home and dashboard host the competition section, which reopens the entry
+    // itself; only other pages are sent to the deep link.
+    // A brand-new account on home would be shown onboarding instead, so it is
+    // sent to the deep link, which hosts the same section.
+    const homeShowsOnboarding = !profileLoading && !!profile && profile.onboarding_completed === false;
+    if (
+      user && hasPitchResume() && route.name !== "pitch" &&
+      (route.name !== "home" || homeShowsOnboarding)
+    ) {
       window.location.hash = PITCH_HASH;
     }
-  }, [user, route.name]);
+  }, [user, route.name, profile, profileLoading]);
 
   // Scroll to top on every route change, except when the URL still carries
   // an in-page anchor (e.g. "#notify") meant for the homepage — that case
@@ -157,7 +165,9 @@ export default function App() {
     page = <PublicProfilePage id={route.id} />;
   } else if (!user) {
     page = <HomePage />;
-  } else if (loading || profileLoading) {
+  } else if (loading || (profileLoading && !profile)) {
+    // (A profile refresh while we already hold a profile keeps the current page
+    // mounted, so e.g. a half-filled competition entry is not thrown away.)
     // Signed in, but we don't yet know whether this is a brand-new
     // account (-> onboarding) or a returning one (-> dashboard). Shown
     // only for the brief window before the profile fetch resolves, so
