@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { supabase } from "../lib/supabaseClient.js";
 import { useAuth } from "../context/AuthContext.jsx";
-import { COMPETITION_ID, TERMS_VERSION, friendlyError } from "../utils/pitchCompetition.js";
+import { COMPETITION_DEADLINE_ISO, COMPETITION_ID, TERMS_VERSION, friendlyError } from "../utils/pitchCompetition.js";
 
 // The deadline lives in the database (competition_settings) so the countdown
 // and the database's own "closed" check always use the same value.
@@ -11,7 +11,7 @@ export function useCompetitionSettings() {
   useEffect(() => {
     let cancelled = false;
     if (!supabase) {
-      setState({ loading: false, deadline: null, failed: true });
+      setState({ loading: false, deadline: COMPETITION_DEADLINE_ISO, failed: true });
       return undefined;
     }
     supabase
@@ -21,7 +21,13 @@ export function useCompetitionSettings() {
       .maybeSingle()
       .then(({ data, error }) => {
         if (cancelled) return;
-        setState({ loading: false, deadline: data?.deadline || null, failed: !!error });
+        // The database value wins. Only when the request itself failed do we fall back
+        // to the published deadline, so the countdown still shows the right time.
+        setState({
+          loading: false,
+          deadline: error ? COMPETITION_DEADLINE_ISO : data?.deadline || null,
+          failed: !!error,
+        });
       });
     return () => {
       cancelled = true;
@@ -33,7 +39,7 @@ export function useCompetitionSettings() {
 
 // review_flags is deliberately not selected: students cannot read it.
 const OWN_COLUMNS =
-  "id, pitch_text, word_count, full_name, school_name, grade_level, email_normalized, " +
+  "id, pitch_text, logic_check, word_count, full_name, school_name, grade_level, email_normalized, " +
   "phone_normalized, terms_accepted_at, terms_version, created_at, updated_at";
 
 export function usePitchSubmission() {
@@ -61,10 +67,11 @@ export function usePitchSubmission() {
 
   // Creates the pitch, or edits it while the deadline is still open.
   const save = useCallback(
-    async (pitchText, terms) => {
+    async (pitchText, logicCheck, terms) => {
       if (!supabase || !userId) return { error: "Please sign in first." };
       const payload = {
         pitch_text: pitchText,
+        logic_check: logicCheck,
         terms_accepted: true,
         terms_version: TERMS_VERSION,
         terms_items: terms,

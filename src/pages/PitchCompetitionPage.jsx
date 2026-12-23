@@ -4,9 +4,11 @@ import { useLanguage } from "../context/LanguageContext.jsx";
 import { useCompetitionSettings, usePitchSubmission } from "../hooks/usePitchCompetition.js";
 import PitchCountdown from "../components/PitchCountdown.jsx";
 import {
-  GRADE_OPTIONS, MAX_WORDS, MAX_CHARS, TERMS_ITEMS, TERMS_VERSION,
+  GRADE_OPTIONS, MAX_WORDS, MAX_CHARS, MAX_LOGIC_WORDS, MAX_LOGIC_CHARS, TERMS_ITEMS, TERMS_VERSION,
+  PITCH_PROMPT, LOGIC_PROMPT, PRIZES, PRIZE_EXTRAS,
   allTermsAccepted, clearDraft, clearPitchResume, countWords, deadlineStatus, emptyTerms,
-  loadDraft, markPitchResume, missingProfileFields, normalizeEmail, normalizePhone, saveDraft,
+  loadDraft, loadLogicDraft, markPitchResume, missingProfileFields, normalizeEmail, normalizePhone,
+  saveDraft, saveLogicDraft,
 } from "../utils/pitchCompetition.js";
 
 function formatWhen(iso) {
@@ -25,6 +27,7 @@ export default function PitchCompetitionPage() {
 
   const [now, setNow] = useState(() => Date.now());
   const [pitch, setPitch] = useState(() => loadDraft());
+  const [logic, setLogic] = useState(() => loadLogicDraft());
   const [terms, setTerms] = useState(emptyTerms);
   const [editing, setEditing] = useState(false);
   const [busy, setBusy] = useState(false);
@@ -46,7 +49,11 @@ export default function PitchCompetitionPage() {
   const missing = useMemo(() => (user ? missingProfileFields(profile, user) : []), [user, profile]);
   const words = countWords(pitch);
   const termsOk = allTermsAccepted(terms);
-  const canSend = open && words >= 1 && words <= MAX_WORDS && pitch.length <= MAX_CHARS && termsOk && !busy;
+  const logicWords = countWords(logic);
+  const canSend =
+    open && words >= 1 && words <= MAX_WORDS && pitch.length <= MAX_CHARS &&
+    logicWords >= 1 && logicWords <= MAX_LOGIC_WORDS && logic.length <= MAX_LOGIC_CHARS &&
+    termsOk && !busy;
 
   function onPitchChange(value) {
     setPitch(value);
@@ -54,9 +61,16 @@ export default function PitchCompetitionPage() {
     setError("");
   }
 
-  // The wireframe's Submit button.
+  function onLogicChange(value) {
+    setLogic(value);
+    saveLogicDraft(value);
+    setError("");
+  }
+
+  // The Submit button in the countdown block.
   function handleSubmitClick() {
     saveDraft(pitch);
+    saveLogicDraft(logic);
     if (!user) {
       markPitchResume();
       window.location.hash = "#/signin";
@@ -70,7 +84,7 @@ export default function PitchCompetitionPage() {
     if (!canSend) return;
     setBusy(true);
     setError("");
-    const { error: saveError } = await save(pitch.trim(), terms);
+    const { error: saveError } = await save(pitch.trim(), logic.trim(), terms);
     setBusy(false);
     if (saveError) {
       setError(saveError);
@@ -83,6 +97,7 @@ export default function PitchCompetitionPage() {
 
   function startEdit() {
     setPitch(submission.pitch_text);
+    setLogic(submission.logic_check || "");
     setTerms(emptyTerms());
     setEditing(true);
     setError("");
@@ -106,6 +121,12 @@ export default function PitchCompetitionPage() {
         <h3 className="pitch-card__title">{t("Your pitch is submitted")}</h3>
         <p className="pitch-receipt__lede">{t("Thank you! Keep this receipt for your records.")}</p>
         <blockquote className="pitch-receipt__pitch">{submission.pitch_text}</blockquote>
+        {submission.logic_check && (
+          <>
+            <p className="pitch-receipt__label">{t("Logic check")}</p>
+            <blockquote className="pitch-receipt__pitch">{submission.logic_check}</blockquote>
+          </>
+        )}
         <dl className="pitch-receipt__list">
           <div><dt>{t("Words")}</dt><dd>{submission.word_count} / {MAX_WORDS}</dd></div>
           <div><dt>{t("Name")}</dt><dd>{submission.full_name}</dd></div>
@@ -163,6 +184,23 @@ export default function PitchCompetitionPage() {
           {words} / {MAX_WORDS} {t("words")}
         </p>
 
+        <label className="pitch-form__label" htmlFor="pitch-logic">
+          {t("Logic check (30 words or fewer)")}
+        </label>
+        <p className="pitch-form__hint">{LOGIC_PROMPT}</p>
+        <textarea
+          id="pitch-logic"
+          className="pitch-form__textarea pitch-form__textarea--short"
+          rows={3}
+          value={logic}
+          onChange={(e) => onLogicChange(e.target.value)}
+          maxLength={MAX_LOGIC_CHARS}
+          aria-describedby="logic-count"
+        />
+        <p id="logic-count" className={`pitch-form__count ${logicWords > MAX_LOGIC_WORDS ? "pitch-form__count--over" : ""}`}>
+          {logicWords} / {MAX_LOGIC_WORDS} {t("words")}
+        </p>
+
         <fieldset className="pitch-terms">
           <legend>{t("Before you submit, please confirm")}</legend>
           {TERMS_ITEMS.map((item) => (
@@ -201,9 +239,37 @@ export default function PitchCompetitionPage() {
         submitDisabled={!!submission && !editing}
       />
       <section className="section pitch-flow">
-        <div className="section__inner pitch-flow__inner">{body}</div>
+        <div className="section__inner pitch-flow__inner">
+          <PitchBrief />
+          {body}
+        </div>
       </section>
     </>
+  );
+}
+
+// The question, the logic check, the prizes and the "register first" note.
+function PitchBrief() {
+  const { t } = useLanguage();
+  return (
+    <div className="pitch-brief" data-testid="pitch-brief">
+      <p className="pitch-brief__eyebrow">{t("The prompt")}</p>
+      <p className="pitch-brief__prompt">{PITCH_PROMPT}</p>
+      <p className="pitch-brief__eyebrow">{t("Logic check (30 words or fewer)")}</p>
+      <p className="pitch-brief__logic">{LOGIC_PROMPT}</p>
+      <ul className="pitch-prizes" aria-label={t("Prizes")}>
+        {PRIZES.map((p) => (
+          <li key={p.place}>
+            <span className="pitch-prizes__place">{t(p.place)}</span>
+            <span className="pitch-prizes__amount">{p.amount}</span>
+          </li>
+        ))}
+      </ul>
+      <p className="pitch-brief__extras">{t(PRIZE_EXTRAS)}</p>
+      <p className="pitch-brief__rule">
+        {t("To enter, register or sign in to ScholarCompass and complete your profile (name, school, grade, email and phone) before submitting.")}
+      </p>
+    </div>
   );
 }
 

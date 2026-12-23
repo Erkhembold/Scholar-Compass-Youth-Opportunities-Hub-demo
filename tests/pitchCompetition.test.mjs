@@ -68,3 +68,53 @@ test("database error codes map to friendly text", () => {
   assert.match(friendlyError('duplicate key value violates unique constraint "competition_submissions_user_id_key"'), /already/i);
   assert.match(friendlyError("???"), /try again/i);
 });
+
+import {
+  COMPETITION_DEADLINE_ISO, COMPETITION_TITLE, PITCH_PROMPT, LOGIC_PROMPT, PRIZES, MAX_LOGIC_WORDS,
+  saveLogicDraft, loadLogicDraft,
+} from "../src/utils/pitchCompetition.js";
+import { readFileSync } from "node:fs";
+
+test("winter 26 deadline is Dec 28 2026 23:59 UBT and drives open/closed", () => {
+  assert.equal(COMPETITION_DEADLINE_ISO, "2026-12-28T23:59:00+08:00");
+  assert.equal(new Date(COMPETITION_DEADLINE_ISO).toISOString(), "2026-12-28T15:59:00.000Z");
+  const d = COMPETITION_DEADLINE_ISO;
+  assert.equal(deadlineStatus(d, Date.parse("2026-12-28T23:58:59+08:00")), "open");
+  assert.equal(deadlineStatus(d, Date.parse("2026-12-28T23:59:00+08:00")), "closed");
+  assert.equal(deadlineStatus(d, Date.parse("2026-12-29T00:00:00+08:00")), "closed");
+  const p = countdownParts(d, Date.parse("2026-12-23T23:59:00+08:00"));
+  assert.deepEqual(p, { days: 5, hours: 0, minutes: 0, seconds: 0 });
+  assert.equal(TERMS_VERSION, "winter-26-v1");
+});
+
+test("prompt, logic check and prize copy", () => {
+  assert.equal(
+    PITCH_PROMPT,
+    "In 100 words or fewer, what is one simple, free way to help Mongolian students\u2014whether in Ulaanbaatar or the aimags\u2014find out about scholarships earlier and actually apply?"
+  );
+  assert.equal(LOGIC_PROMPT, "In one sentence, what could go wrong with your idea?");
+  assert.equal(MAX_LOGIC_WORDS, 30);
+  assert.deepEqual(PRIZES.map((p) => p.amount), ["60,000\u20ae", "35,000\u20ae", "25,000\u20ae"]);
+  assert.match(COMPETITION_TITLE, /Winter \u201926 100-Word Pitch Competition/);
+});
+
+test("logic check errors are friendly and the migration keeps the existing gates", () => {
+  assert.match(friendlyError("logic_check_empty"), /logic check/i);
+  assert.match(friendlyError("logic_check_too_long"), /30 words/);
+  assert.match(friendlyError('column "logic_check" does not exist'), /try again/i);
+  const sql = readFileSync(new URL("../supabase/winter_pitch_logic_check.sql", import.meta.url), "utf8");
+  assert.match(sql, /2026-12-28 23:59:00\+08/);
+  const code = sql.split("\n").filter((l) => !l.trim().startsWith("--")).join("\n");
+  assert.doesNotMatch(code, /drop (policy|table)|unique|review_flags|terms_version/i);
+  assert.match(sql, /> 30/);
+});
+
+test("the page keeps the gates: drafts, resume, profile check, four terms, receipt", () => {
+  const page = readFileSync(new URL("../src/pages/PitchCompetitionPage.jsx", import.meta.url), "utf8");
+  for (const needle of ["saveDraft", "saveLogicDraft", "markPitchResume", "missingProfileFields", "allTermsAccepted", "pitch-receipt", "Edit my pitch", "PitchBrief"]) {
+    assert.ok(page.includes(needle), needle);
+  }
+  const hook = readFileSync(new URL("../src/hooks/usePitchCompetition.js", import.meta.url), "utf8");
+  assert.ok(hook.includes("logic_check") && hook.includes("TERMS_VERSION") && !/review_flags,/.test(hook.split("OWN_COLUMNS")[1].slice(0, 300)));
+  assert.equal(TERMS_ITEMS.length, 4);
+});

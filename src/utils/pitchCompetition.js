@@ -7,8 +7,27 @@ export const COMPETITION_ID = "winter-26-pitch";
 export const TERMS_VERSION = "winter-26-v1";
 export const MAX_WORDS = 100;
 export const MAX_CHARS = 1500;
+export const MAX_LOGIC_WORDS = 30;
+export const MAX_LOGIC_CHARS = 400;
 
-export const COMPETITION_TITLE = "SCHOLARCOMPASS WINTER 26 100 WORD PITCH COMPETITION";
+// The real deadline lives in the database (competition_settings.deadline) and
+// is enforced there. This is the same instant (Dec 28, 2026, 23:59 Ulaanbaatar
+// time); it only backs up the countdown if the settings request fails, and it
+// is the value the SQL files set.
+export const COMPETITION_DEADLINE_ISO = "2026-12-28T23:59:00+08:00";
+
+export const COMPETITION_TITLE = "ScholarCompass Winter \u201926 100-Word Pitch Competition";
+
+export const PITCH_PROMPT =
+  "In 100 words or fewer, what is one simple, free way to help Mongolian students\u2014whether in Ulaanbaatar or the aimags\u2014find out about scholarships earlier and actually apply?";
+export const LOGIC_PROMPT = "In one sentence, what could go wrong with your idea?";
+
+export const PRIZES = [
+  { place: "1st place", amount: "60,000\u20ae" },
+  { place: "2nd place", amount: "35,000\u20ae" },
+  { place: "3rd place", amount: "25,000\u20ae" },
+];
+export const PRIZE_EXTRAS = "Plus verified digital certificates and perks";
 
 // The four acceptances. Keys are stored in competition_submissions.terms_items.
 export const TERMS_ITEMS = [
@@ -111,6 +130,7 @@ export function pad2(n) {
 // ---- local draft + resume-after-sign-in ----
 
 const DRAFT_KEY = "sc:pitch-draft:v1";
+const LOGIC_DRAFT_KEY = "sc:pitch-logic-draft:v1";
 const RESUME_KEY = "sc:pitch-resume:v1";
 const RESUME_MAX_AGE_MS = 24 * 60 * 60 * 1000;
 
@@ -143,11 +163,33 @@ export function loadDraft() {
   }
 }
 
+export function saveLogicDraft(text) {
+  const s = store();
+  if (!s) return;
+  try {
+    if (String(text ?? "").trim() === "") s.removeItem(LOGIC_DRAFT_KEY);
+    else s.setItem(LOGIC_DRAFT_KEY, String(text));
+  } catch (e) {
+    // ignore
+  }
+}
+
+export function loadLogicDraft() {
+  const s = store();
+  if (!s) return "";
+  try {
+    return s.getItem(LOGIC_DRAFT_KEY) || "";
+  } catch (e) {
+    return "";
+  }
+}
+
 export function clearDraft() {
   const s = store();
   if (!s) return;
   try {
     s.removeItem(DRAFT_KEY);
+    s.removeItem(LOGIC_DRAFT_KEY);
   } catch (e) {
     // ignore
   }
@@ -201,6 +243,10 @@ export function friendlyError(message) {
   if (m.includes("terms_required")) return "Please accept all four statements before submitting.";
   if (m.includes("pitch_empty")) return "Please write your pitch first.";
   if (m.includes("pitch_too_long")) return `Your pitch must be ${MAX_WORDS} words or fewer.`;
+  if (m.includes("logic_check_empty")) return "Please answer the logic check in one sentence.";
+  if (m.includes("logic_check_too_long")) return `Your logic check must be ${MAX_LOGIC_WORDS} words or fewer.`;
+  if (m.includes("logic_check") && m.includes("column"))
+    return "Submissions are being updated right now. Your draft is saved on this device; please try again in a few minutes.";
   if (m.includes("competition_submissions_user_id_key") || m.includes("duplicate key"))
     return "You have already submitted a pitch.";
   return "Something went wrong saving your pitch. Please try again.";

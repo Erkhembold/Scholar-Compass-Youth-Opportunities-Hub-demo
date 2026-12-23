@@ -52,6 +52,9 @@ export default function PitchCountdown({ deadline, loading, onSubmit, submitLabe
         >
           {submitLabel || t("Submit")}
         </button>
+        <p className="pitch-hero__note">
+          {t("Register or sign in to ScholarCompass and complete your profile before submitting.")}
+        </p>
       </div>
     </section>
   );
