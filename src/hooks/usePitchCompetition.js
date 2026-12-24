@@ -38,9 +38,18 @@ export function useCompetitionSettings() {
 }
 
 // review_flags is deliberately not selected: students cannot read it.
-const OWN_COLUMNS =
-  "id, pitch_text, logic_check, research_consent, word_count, full_name, school_name, grade_level, email_normalized, " +
+const OWN_COLUMNS_BASE =
+  "id, pitch_text, logic_check, word_count, full_name, school_name, grade_level, email_normalized, " +
   "phone_normalized, terms_accepted_at, terms_version, created_at, updated_at";
+const OWN_COLUMNS = OWN_COLUMNS_BASE.replace("logic_check,", "logic_check, research_consent,");
+
+// research_consent is OPTIONAL. If the database has not got that column yet
+// (migration not applied / schema cache stale), it must never block an entry
+// or hide one that was already saved.
+function isMissingResearchColumn(error) {
+  const m = String(error?.message || "");
+  return m.includes("research_consent") && (m.includes("column") || m.includes("schema cache"));
+}
 
 export function usePitchSubmission() {
   const { user } = useAuth();
@@ -52,12 +61,19 @@ export function usePitchSubmission() {
       setState({ loading: false, submission: null });
       return;
     }
-    const { data } = await supabase
+    let res = await supabase
       .from("competition_submissions")
       .select(OWN_COLUMNS)
       .eq("user_id", userId)
       .maybeSingle();
-    setState({ loading: false, submission: data || null });
+    if (res.error && isMissingResearchColumn(res.error)) {
+      res = await supabase
+        .from("competition_submissions")
+        .select(OWN_COLUMNS_BASE)
+        .eq("user_id", userId)
+        .maybeSingle();
+    }
+    setState({ loading: false, submission: res.data || null });
   }, [userId]);
 
   useEffect(() => {
@@ -78,9 +94,16 @@ export function usePitchSubmission() {
         terms_items: terms,
       };
       const existing = state.submission;
-      const { error } = existing
-        ? await supabase.from("competition_submissions").update(payload).eq("user_id", userId)
-        : await supabase.from("competition_submissions").insert({ user_id: userId, ...payload });
+      const write = (body) =>
+        existing
+          ? supabase.from("competition_submissions").update(body).eq("user_id", userId)
+          : supabase.from("competition_submissions").insert({ user_id: userId, ...body });
+      let { error } = await write(payload);
+      if (error && isMissingResearchColumn(error)) {
+        // Retry without the optional research flag so the entry still goes through.
+        const { research_consent, ...withoutResearch } = payload;
+        ({ error } = await write(withoutResearch));
+      }
       if (error) {
         await load();
         return { error: friendlyError(error.message) };

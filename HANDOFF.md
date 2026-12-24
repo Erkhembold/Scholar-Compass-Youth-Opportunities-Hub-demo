@@ -1253,3 +1253,9 @@ Appended to `data/opportunities.js`: (1) **Learning Planet Youth Design Challeng
 - App.jsx: resume redirect to `#/pitch` now only for non-home routes or a brand-new (not onboarded) account on home; and the "Loading..." placeholder no longer replaces the page when a profile is already loaded (so a profile refresh does not unmount a half-filled entry).
 - DB: `supabase/winter_pitch_logic_check.sql` now also adds `research_consent boolean not null default false` (+ grants). Idempotent; run it once. Until `research_consent` exists, saving shows "Submissions are being updated" and nothing is lost (draft is local).
 - Verified in a browser against a mocked Supabase (sign-in sheet, profile card, insert payload, receipt); NOT verified with a real signed-in user on production.
+
+## Fixed: pitch submit always said "Submissions are being updated right now" (Dec 24, 2026)
+- Root cause: production `competition_submissions` had `logic_check` but NOT `research_consent`. The one-page form sends `research_consent` on every insert/update, Postgres rejected it ("column ... does not exist"), and `friendlyError()` maps any missing `logic_check`/`research_consent` column to that message. Every submit failed, ticked or not.
+- DB: `supabase/winter_pitch_logic_check.sql` applied to production Dec 24 (columns + grants + `competition_logic_check_guard` trigger + deadline re-assert). Verified: both columns exist, trigger exists, deadline = 2026-12-28 15:59 UTC, 0 submissions. PostgREST schema cache reloaded.
+- Client (`src/hooks/usePitchCompetition.js`): `research_consent` is optional, so if the column is ever missing the write is retried without it and the read-back falls back to columns without it. `logic_check` is NOT retried without (it is required). Build + 133 tests pass.
+- Not verified with a real signed-in user on production.
