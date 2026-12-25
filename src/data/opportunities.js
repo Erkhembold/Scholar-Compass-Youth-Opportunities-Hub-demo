@@ -51,6 +51,9 @@ import oxfordProjectImg from "../assets/opportunities/oxford-project-competition
 import lpydcImg from "../assets/opportunities/learning-planet-ydc-2026-2027.png";
 import riseErdenetImg from "../assets/opportunities/rise-erdenet-ambassador.png";
 import taiwanIcdfImg from "../assets/opportunities/taiwan-icdf-scholarship-2027.png";
+import lotStaffImg from "../assets/opportunities/lot-2027-staff.png";
+import mitDlabImg from "../assets/opportunities/mit-dlab-youth-co-design-summit.png";
+import oyuHackathonImg from "../assets/opportunities/oyu-tolgoi-mining-innovation-hackathon.png";
 
 export const FILTERS = [
   { id: "all", label: "All" },
@@ -1394,5 +1397,110 @@ Applicants must register on the TaiwanICDF website by March 15, 2027. In the mea
       { label: "TaiwanICDF official website", href: "https://www.icdf.org.tw" },
     ],
     contactNote: "Register on the TaiwanICDF website by March 15, 2027 and apply to the participating universities separately.",
+  },
+  {
+    id: "lot-2027-staff-applications",
+    title: "Leaders of Tomorrow (LOT) 2027 — Staff & Volunteer Applications",
+    category: "volunteering",
+    image: lotStaffImg,
+    pattern: "dots",
+    deadline: { date: "2027-01-31" },
+    essential: {
+      duration: "LOT 2027 exchange programme season",
+      cost: "Not specified in the announcement",
+      participants: "Not specified",
+      whoFor: "Motivated, creative and dependable people with strengths in teaching, design, writing or organization",
+      organizer: "Leaders of Tomorrow (LOT)",
+    },
+    description: `LOT 2027 staff applications are officially OPEN!
+
+We are looking for motivated, creative, and dependable people to help deliver an exchange experience that brings young people together from around the world. Whether your strengths lie in teaching, design, writing, or organization, there is a place for you on our team.
+
+Open positions:
+• Administrative Assistant
+• Admissions Associate
+• Bridge Fellow
+• Copywriter
+• English Language Instructor
+• Graphic Designer
+• Program Assistant
+• Program Facilitator
+• Program Interviewer
+• Program Reviewer
+• Social Media Coordinator
+• STEAM Trainer
+
+Build meaningful connections. Grow your skills. Make a real difference in the lives of young people around the world.
+
+Deadline: January 31, 2027
+
+Монгол товчлол: Leaders of Tomorrow (LOT) 2027 оны хөтөлбөрийн ажилтан, сайн дурынхныг урьж байна. Багш, дизайн, зохиол бичвэр, зохион байгуулалтын чиглэлээр 12 албан тушаал нээлттэй. Өргөдлийн эцсийн хугацаа: 2027 оны 1-р сарын 31.`,
+    links: [{ label: "Apply for a staff position", href: "https://bridges.lotep.org/admissions/staff/positions/" }],
+  },
+  {
+    id: "mit-dlab-youth-co-design-summit-2027",
+    title: "MIT D-Lab Youth Co-Design Summit — Ulaanbaatar Living Lab",
+    category: "events",
+    image: mitDlabImg,
+    pattern: "radial",
+    deadline: { date: "2026-12-28" },
+    essential: {
+      duration: "5 days, January 11–15, 2027",
+      cost: "Not specified in the announcement",
+      participants: "Not specified",
+      whoFor: "Mongolian students and young people interested in air pollution, energy and urban planning",
+      organizer: "MIT D-Lab with Ulaanbaatar Living Lab (Impact Lab venue)",
+    },
+    description: `Massachusetts-ийн Технологийн Институт (MIT)-ийн D-Lab Монголын оюутан залууст зориулсан Youth Co-Design Summit хөтөлбөрт оролцогчдыг урьж байна!
+
+Та таван өдрийн турш MIT болон Wellesley коллежийн оюутнуудтай хамтран Улаанбаатар хотын агаарын бохирдол, эрчим хүч, хот төлөвлөлтийн тулгамдсан асуудлыг шийдэх, олон нийтэд тулгуурласан шийдлийг боловсруулна.
+
+Хөтөлбөрийн хүрээнд та:
+• MIT D-Lab-ын Design Cycle аргачлалаар асуудлыг тодорхойлж, системээр сэтгэж сурна
+• Багаараа санаа гаргаж, түүнийгээ туршина
+• Эрчим хүчний тэгш, тэсвэртэй байдлын талаарх ойлголтоо гүнзгийрүүлнэ
+
+Хугацаа: 2027 оны 1-р сарын 11–15
+Хаяг: Impact Lab
+Бүртгүүлэх эцсийн хугацаа: 12-р сарын 28 (Даваа) дуустал
+
+Бүртгэл: ublivinglab.com хаягаар орон өргөдлөө илгээгээрэй.
+
+Visuals by @yesuqn`,
+    links: [{ label: "Ulaanbaatar Living Lab (apply here)", href: "https://ublivinglab.com" }],
+  },
+  {
+    id: "oyu-tolgoi-mining-innovation-hackathon-2027",
+    title: "Oyu Tolgoi × Startup Mongolia — Mining Innovation Hackathon (45 million ₮ prize pool)",
+    category: "competitions",
+    image: oyuHackathonImg,
+    pattern: "grid",
+    deadline: { date: "2027-01-08" },
+    essential: {
+      duration: "3 days, January 22–24, 2027, Ulaanbaatar",
+      cost: "Free to apply · prize pool 45,000,000₮",
+      participants: "Individuals, teams of 3–5, or startups; 30 ideas shortlisted, 15 go on to build prototypes",
+      whoFor: "Anyone aged 18+, any profession: individuals, teams and startups with ideas for mining operations",
+      organizer: "Oyu Tolgoi with Startup Mongolia NGO",
+    },
+    description: `“ОЮУ ТОЛГОЙ" КОМПАНИ, СТАРТАП МОНГОЛ ТББ ХАМТРАН “MINING INNOVATION. HACKATHON” АРГА ХЭМЖЭЭГ ЗОХИОН БАЙГУУЛНА
+
+Бүртгэл 2026 оны 12-р сарын 21-ээс 2027 оны 1-р сарын 8 хүртэл явагдана. Шагналын сан 45 сая төгрөг.
+
+“Оюу толгой” компанийн санаачилгаар уул уурхайн салбарын бодит сорилт, хэрэгцээнд шийдэл олох, инновац бүтээх зорилготой Mining Innovation. Hackathon арга хэмжээг “Стартап монгол” ТББ-тай хамтран 2027 оны 1 дүгээр сарын 22-24-ний өдрүүдэд Улаанбаатар хотод зохион байгуулна. Өргөдлийг 2027 оны 1 дүгээр сарын 8-ны өдрийг дуустал цахимаар хүлээн авна.
+
+Гурван өдрийн турш Оюу толгойн ажилтнуудтай нэг дор цуглаж, уурхайн үйлдвэрлэл, үйл ажиллагааг илүү аюулгүй, бүтээмжтэй, тогтвортой болгох шинэлэг санаа боловсруулж, хэрэгжихүйц туршилтын загвар (prototype) хөгжүүлнэ. Шийдэл заавал технологийн байх шаардлагагүй, үйл ажиллагаа, үйлдвэрлэлийн шийдэл байж болно.
+
+Шалгаруулалт: ирүүлсэн өргөдлөөс 30 санааг шигшиж хакатонд оролцуулна. Эхний өдөр (1-р сарын 22) 15 санааг сонгож, баг бүрдэж прототип боловсруулна. Сүүлийн өдөр 15 баг шүүгчдийн өмнө шийдлээ танилцуулж, шилдэг 3 багийг шалгаруулна.
+
+Хэн оролцож болох вэ?
+• Хувь хүн: 18-аас дээш насны ямар ч мэргэжилтэй хүмүүс
+• Баг: 3-5 хүний бүрэлдэхүүнтэй
+• Стартап: Жижиг, дунд үйлдвэр, үйлчилгээг дэмжих тухай хуулийн 5 дугаар зүйлд заасан ангилалд хамаарах хуулийн этгээд
+
+Хэрхэн бүртгүүлэх вэ? Цахим маягт бөглөж, шийдэл санаагаа нэг минутад багтаан танилцуулсан pitch видеогоо хавсаргана. Нэг өргөдөл гаргагч нэг санаа ирүүлнэ.
+
+Шагнал (нийт 45 сая төгрөг): 1-р байр 20 сая, 2-р байр 15 сая, 3-р байр 10 сая төгрөг. Оролцогчид Оюу толгойн мэргэжилтнүүд, бизнес, технологийн mentor-уудаас зөвлөгөө авах, уул уурхайн инновацын хүрээлэлд өөрсдийгөө таниулах боломжтой.`,
+    links: [{ label: "Register (Startup Mongolia)", href: "https://startupmongol.com/events/mining-innovation-hackathon" }],
   },
 ];
