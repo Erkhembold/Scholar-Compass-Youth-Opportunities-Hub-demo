@@ -54,6 +54,10 @@ import taiwanIcdfImg from "../assets/opportunities/taiwan-icdf-scholarship-2027.
 import lotStaffImg from "../assets/opportunities/lot-2027-staff.png";
 import mitDlabImg from "../assets/opportunities/mit-dlab-youth-co-design-summit.png";
 import oyuHackathonImg from "../assets/opportunities/oyu-tolgoi-mining-innovation-hackathon.png";
+import readersImg from "../assets/opportunities/worldwide-readers-volunteers-2027.png";
+import heritageInternImg from "../assets/opportunities/heritage-high-school-internship-2027.png";
+import earthPrizeImg from "../assets/opportunities/earth-prize-2027.png";
+import notreDameImg from "../assets/opportunities/notre-dame-leadership-seminars.png";
 
 export const FILTERS = [
   { id: "all", label: "All" },
@@ -1502,5 +1506,128 @@ Visuals by @yesuqn`,
 
 Шагнал (нийт 45 сая төгрөг): 1-р байр 20 сая, 2-р байр 15 сая, 3-р байр 10 сая төгрөг. Оролцогчид Оюу толгойн мэргэжилтнүүд, бизнес, технологийн mentor-уудаас зөвлөгөө авах, уул уурхайн инновацын хүрээлэлд өөрсдийгөө таниулах боломжтой.`,
     links: [{ label: "Register (Startup Mongolia)", href: "https://startupmongol.com/events/mining-innovation-hackathon" }],
+  },
+  {
+    id: "worldwide-readers-volunteers-2027",
+    title: "The Worldwide Readers Book Club — 2027 Volunteer (Сайн дурын ажилтан) Recruitment",
+    category: "volunteering",
+    image: readersImg,
+    pattern: "dots",
+    essential: {
+      duration: "One Saturday a month, 4 hours (13:30–17:30)",
+      cost: "Free · phone and transport costs are covered",
+      participants: "Not specified",
+      whoFor: "Ages 16+, respecting Mongolian traditions, aspiring global citizens; Mongolian script (reading level) and English B1 or above",
+      organizer: "The Worldwide Readers Book Club",
+    },
+    description: `2027 ОНЫ “САЙН ДУРЫН АЖИЛТАН”-Ы ЭЛСЭЛТ ЗАРЛАГДЛАА
+
+Тавигдах шаардлага:
+• 16-с дээш настай
+• Монгол ёс заншилаа дээдэлдэг
+• Дэлхийн иргэн болохыг эрмэлзэгч
+
+Хэлний мэдлэг:
+• Монгол бичиг (унших хэмжээнд)
+• Англи хэл (B1 дээш)
+• Бусад гадаад хэлний аль нэгийг эзэмшсэн байвал давуу тал болно (Хятад, Орос, Герман, Япон, Солонгос, Франц)
+
+Байршил:
+• Улаанбаатар хот
+• 21 аймаг
+• Дэлхийн нийслэл хотууд
+
+Манай багт нэгдсэнээр:
+• Сертификат
+• Утас, унааны зардал
+• Мэргэжил сонгох зөвлөгөө
+• Тэтгэлэг авах зөвлөгөө
+• Сард нэг удаа Бямба гарагт 4 цаг зарцуулна (13:30 - 17:30)
+• Тусгай уулзалт, дотоод арга хэмжээ
+• Спонсорын бэлэг
+• Хөгжилдөнгөө суралцах боломж
+• Сургалтын тэтгэлэг (ТББ-ын журмын дагуу)
+
+Хэрхэн өргөдөл өгөх вэ: танилцуулгаа мэйлээр илгээнэ үү: theworldwidereaders@gmail.com`,
+    links: [{ label: "The Worldwide Readers on Instagram", href: "https://www.instagram.com/theworldwidereaders/" }],
+    contactNote: "No deadline was announced. Send your introduction to theworldwidereaders@gmail.com.",
+  },
+  {
+    id: "heritage-high-school-internship-2027",
+    title: "Ахлах ангийн дадлагын хөтөлбөр — Мэдье. Ойлгоё. Өвлөе. (history, culture and heritage)",
+    category: "internships",
+    image: heritageInternImg,
+    pattern: "grid",
+    deadline: { date: "2026-12-30", time: "23:59" },
+    essential: {
+      duration: "4 weeks, January 2–30, 2027 (6+ hours a week, 24–40 hours in total)",
+      cost: "250,000₮ programme fee, paid only if you are selected",
+      participants: "10 students",
+      whoFor: "Grade 10–11 students interested in history, culture and heritage",
+      organizer: "Partners on the poster: Natural History Museum of Mongolia, Ulaanbaatar City Museum, National Library of Mongolia, Steppe Futurism, Mongolian Art Gallery",
+    },
+    description: `Мэдье. Ойлгоё. Өвлөе.
+
+Бид 10–11-р ангийн сурагчдадаа зориулан 4 долоо хоногийн дадлагын хөтөлбөр зарлаж байна.
+
+Хөтөлбөрийн хугацаанд сурагчид түүх, соёл, өвийн чиглэлийн байгууллагад долоо хоногт багадаа 6 цаг, дадлагын хугацаанд нийт 24–40 цаг дадлагажиж, цуглуулсан мэдлэг, туршлага, сэтгэгдэл дээрээ тулгуурлан тухайн байгууллагад хэрэгжүүлж болох санал боловсруулан танилцуулна.
+
+• Бүртгэлийн хугацаа: 2026 оны 12-р сарын 30-ны 23:59 хүртэл (холбоосыг bio дээр байршуулсан)
+• Хөтөлбөрийн хугацаа: 2027 оны 1-р сарын 2–30
+• Суудлын тоо: 10 сурагч
+• Хөтөлбөрийн хураамж: 250,000₮ (зөвхөн шалгарсан тохиолдолд суудлаа баталгаажуулж төлнө)
+• Төлбөрт багтах зүйлс: ОЙ өвийн өртөөн сургалт, мэргэжил сонголт / их дээд сургуулийн элсэлтийн ганцаарчилсан зөвлөгөө, явцын уулзалт, нээлт болон хаалтын үйл ажиллагаа (тус бүр 1 удаа).`,
+    links: [],
+    contactNote: "The registration link is in the organizer's Instagram bio (it was not included in the post text).",
+  },
+  {
+    id: "the-earth-prize-2027",
+    title: "The Earth Prize 2027 — Global Sustainability Competition (US$100,000+ in prizes)",
+    category: "competitions",
+    image: earthPrizeImg,
+    pattern: "radial",
+    deadline: { date: "2027-01-10" },
+    essential: {
+      duration: "Register by Jan 10, 2027; project submissions by Jan 31, 2027",
+      cost: "Free to register · US$100,000+ in prizes",
+      participants: "Individuals or teams of up to 5 students",
+      whoFor: "Students aged 13–19 anywhere in the world, in secondary education",
+      organizer: "The Earth Prize (The Earth Foundation, Geneva)",
+    },
+    description: `The Earth Prize is a flagship global sustainability competition for young people aged 13–19. You develop a real project tackling an environmental challenge, and the best projects win funding and global recognition.
+
+• Students aged 13–19
+• Open worldwide
+• US$100,000+ in prizes
+• Register by 10 January 2027
+• The 2027 submission portal is now open
+
+According to the official site, project submissions are due by 31 January 2027, selected Scholar teams are matched with mentors, and regional winners receive US$10,000 to implement their project.
+
+Монгол товчлол: The Earth Prize бол 13–19 настай сурагчдад зориулсан дэлхийн хэмжээний тогтвортой байдлын уралдаан. Байгаль орчны бодит асуудлыг шийдэх төсөл боловсруулж, шилдэг төслүүд санхүүжилт болон олон улсын хүлээн зөвшөөрөлт авна. Бүртгүүлэх эцсийн хугацаа: 2027 оны 1-р сарын 10.`,
+    links: [{ label: "The Earth Prize 2027 (official site)", href: "https://www.theearthprize.org/2027" }],
+  },
+  {
+    id: "notre-dame-leadership-seminars",
+    title: "Notre Dame Leadership Seminars — 10-day, fully funded programme",
+    category: "events",
+    image: notreDameImg,
+    pattern: "grid",
+    essential: {
+      duration: "10 days on the University of Notre Dame campus",
+      cost: "Tuition, housing and meals are paid by the University",
+      participants: "About 150 students admitted each year",
+      whoFor: "Academically talented students who show impressive leadership in their communities",
+      organizer: "University of Notre Dame",
+    },
+    description: `Leadership Seminars is a competitive, 10-day program on Notre Dame's campus for academically talented students who show impressive leadership within their communities. Approximately 150 students are admitted to Leadership Seminars each year, and students could be eligible to receive one transferable college credit upon completion of the program.
+
+Tuition, housing, and meals for students admitted to Leadership Seminars will be paid for by the University.
+
+Applications are live.
+
+Монгол товчлол: Notre Dame их сургуулийн 10 хоногийн Leadership Seminars хөтөлбөр нь олон нийтдээ манлайлал харуулдаг, сурлагын өндөр амжилттай сурагчдад зориулагдсан. Жил бүр ойролцоогоор 150 сурагч элсэх ба сургалтын төлбөр, байр, хоолыг их сургууль хариуцна. Хөтөлбөр дуусгасан сурагч нэг шилжүүлж болох коллежийн кредит авах боломжтой. Өргөдөл одоо нээлттэй.`,
+    links: [{ label: "Apply (Notre Dame enrollment portal)", href: "https://enrollment.nd.edu/portal/appstart" }],
+    contactNote: "The announcement did not state a deadline, travel costs, grade level or dates; check the application portal for them.",
   },
 ];
