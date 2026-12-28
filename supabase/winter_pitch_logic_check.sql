@@ -49,7 +49,7 @@ create trigger competition_logic_check_guard
   before insert or update on public.competition_submissions
   for each row execute function public.competition_logic_check_guard();
 
--- 4. Deadline: Dec 28, 2026, 23:59 Ulaanbaatar time (= 2026-12-28 15:59 UTC).
+-- 4. Deadline: Jan 7, 2027, 23:59 Ulaanbaatar time (= 2027-01-07 15:59 UTC). Extended from Dec 28, 2026.
 update public.competition_settings
-   set deadline = '2026-12-28 23:59:00+08', updated_at = now()
+   set deadline = '2027-01-07 23:59:00+08', updated_at = now()
  where competition = 'winter-26-pitch';

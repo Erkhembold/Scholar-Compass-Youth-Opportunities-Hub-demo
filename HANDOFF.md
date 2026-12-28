@@ -1267,3 +1267,7 @@ Appended to `data/opportunities.js`: (1) **The Worldwide Readers Book Club 2027 
 
 ## Two more opportunities (Dec 28, 2026)
 `data/opportunities.js`: **YRIS (Yale Review of International Studies) Essay Prize 2027** (`competitions`, essays due 2027-01-31, ceremony Feb 21; early-bird Dec 27 already ended, noted on the card; register link had utm tracking parameters removed) and **Yale EP Global Ambassador Program** (`internships`, no deadline, link highschoolessaycomp.org/ambassadors). Links not opened by Claude.
+
+## Deadline extended (Dec 28, 2026)
+- Pitch competition deadline moved from Dec 28 2026 23:59 UBT to **Jan 7 2027 23:59 UBT** (2027-01-07 15:59 UTC). Applied directly to production `competition_settings.deadline`; the countdown and the `competition_submissions_guard` trigger both read it, so it is live without a redeploy.
+- Code fallback constant, `supabase/winter_pitch_logic_check.sql` and tests updated to match. The unrelated MIT D-Lab listing in `opportunities.js` still ends Dec 28 on purpose.
