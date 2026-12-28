@@ -1264,3 +1264,6 @@ Appended to `data/opportunities.js`: (1) **LOT 2027 staff applications** (`volun
 
 ## Four more opportunities (Dec 28, 2026)
 Appended to `data/opportunities.js`: (1) **The Worldwide Readers Book Club 2027 volunteers** (`volunteering`, no deadline, apply by email to theworldwidereaders@gmail.com, Instagram link), (2) **Heritage internship for grade 10-11 "Мэдье. Ойлгоё. Өвлөе."** (`internships`, deadline 2026-12-30 23:59, Jan 2-30 2027, 250,000 MNT fee only if selected, 10 seats; registration link only in their Instagram bio, partner list read off logos on the poster), (3) **The Earth Prize 2027** (`competitions`, registration deadline 2027-01-10, submissions Jan 31; link https://www.theearthprize.org/2027 checked via web search), (4) **Notre Dame Leadership Seminars** (`events`, no deadline given, link enrollment.nd.edu/portal/appstart from the post). Thumbnails added in `assets/opportunities/`.
+
+## Two more opportunities (Dec 28, 2026)
+`data/opportunities.js`: **YRIS (Yale Review of International Studies) Essay Prize 2027** (`competitions`, essays due 2027-01-31, ceremony Feb 21; early-bird Dec 27 already ended, noted on the card; register link had utm tracking parameters removed) and **Yale EP Global Ambassador Program** (`internships`, no deadline, link highschoolessaycomp.org/ambassadors). Links not opened by Claude.

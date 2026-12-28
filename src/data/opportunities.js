@@ -58,6 +58,8 @@ import readersImg from "../assets/opportunities/worldwide-readers-volunteers-202
 import heritageInternImg from "../assets/opportunities/heritage-high-school-internship-2027.png";
 import earthPrizeImg from "../assets/opportunities/earth-prize-2027.png";
 import notreDameImg from "../assets/opportunities/notre-dame-leadership-seminars.png";
+import yrisImg from "../assets/opportunities/yris-essay-prize-2027.png";
+import yaleAmbassadorImg from "../assets/opportunities/yale-ep-global-ambassador.png";
 
 export const FILTERS = [
   { id: "all", label: "All" },
@@ -1629,5 +1631,57 @@ Applications are live.
 Монгол товчлол: Notre Dame их сургуулийн 10 хоногийн Leadership Seminars хөтөлбөр нь олон нийтдээ манлайлал харуулдаг, сурлагын өндөр амжилттай сурагчдад зориулагдсан. Жил бүр ойролцоогоор 150 сурагч элсэх ба сургалтын төлбөр, байр, хоолыг их сургууль хариуцна. Хөтөлбөр дуусгасан сурагч нэг шилжүүлж болох коллежийн кредит авах боломжтой. Өргөдөл одоо нээлттэй.`,
     links: [{ label: "Apply (Notre Dame enrollment portal)", href: "https://enrollment.nd.edu/portal/appstart" }],
     contactNote: "The announcement did not state a deadline, travel costs, grade level or dates; check the application portal for them.",
+  },
+  {
+    id: "yris-essay-prize-2027",
+    title: "Yale Review of International Studies (YRIS) Essay Prize 2027",
+    category: "competitions",
+    image: yrisImg,
+    pattern: "grid",
+    deadline: { date: "2027-01-31" },
+    essential: {
+      duration: "Essays due Jan 31, 2027 · live virtual award ceremony Feb 21, 2027",
+      cost: "Free to enter · Gold winner receives up to $3,990 in cash and scholarship combined",
+      participants: "Individual essays of 1,000 to 1,500 words",
+      whoFor: "High school students worldwide",
+      organizer: "Yale Review of International Studies (YRIS), with Lumiere Education",
+    },
+    description: `The Yale Review of International Studies Essay Prize invites students to take a side on the questions shaping international affairs: live disputes that policymakers are arguing over right now. Winning essays are published by YRIS, reaching an audience that already follows these debates closely.
+
+This edition adds four prompts, scholarships, and a live award ceremony. Judges reward a clear position, defended with evidence, and tested against the strongest objection a careful reader could raise.
+
+Winners are selected by YRIS's undergraduate editors at Yale, against a published rubric, in a double-blind review process.
+
+The top three essays (Gold, Silver, Bronze) win cash, a scholarship, and guaranteed publication in YRIS. The Gold winner receives up to $3,990 in cash and scholarship combined.
+
+Free to enter, open to high school students worldwide, up to 1,500 words, essays due January 31, 2027. Winners are honored at a live virtual ceremony on February 21, 2027.
+
+(The early-bird bonus of an extra $100 on any scholarship for submitting by December 27, 2026 has ended.)
+
+Монгол товчлол: Йелийн их сургуулийн YRIS сэтгүүлийн олон улсын харилцааны эссэ уралдаан. Дунд сургуулийн сурагчид дэлхий даяар үнэ төлбөргүй оролцох боломжтой, эссэ 1,000–1,500 үгтэй, эцсийн хугацаа 2027 оны 1-р сарын 31. Шилдэг 3 эссэ (Алт, Мөнгө, Хүрэл) бэлэн мөнгө, тэтгэлэг авч YRIS сэтгүүлд хэвлэгдэнэ. Алтан шагнал хүртэгч бэлэн мөнгө болон тэтгэлэг хамтдаа 3,990 ам.доллар хүртэл авна.`,
+    links: [{ label: "Register for free (Yale Essay Prize)", href: "https://yale.highschoolessaycomp.org/register" }],
+  },
+  {
+    id: "yale-ep-global-ambassador-program",
+    title: "Yale EP Global Ambassador Program (Regional / National Ambassador, Global Growth Fellow)",
+    category: "internships",
+    image: yaleAmbassadorImg,
+    pattern: "dots",
+    essential: {
+      duration: "Not specified",
+      cost: "Free to apply · ambassadors earn certificates, recognition and monetary awards",
+      participants: "A small international cohort",
+      whoFor: "Ambitious high school students; selective, every application is reviewed individually",
+      organizer: "Yale Essay Prize, hosted with the Yale Review of International Studies",
+    },
+    description: `The Yale EP Global Ambassador Program is a selective role for ambitious high school students, run with the Yale Essay Prize, hosted with the Yale Review of International Studies, Yale's undergraduate global affairs journal.
+
+Join a small international cohort of student leaders as a Regional Ambassador, National Ambassador, or Global Growth Fellow. Ambassadors earn certificates, recognition, and monetary awards, get featured on the website and Instagram, and gain leadership experience to highlight on their college applications.
+
+Every application is reviewed individually, and not everyone is selected.
+
+Монгол товчлол: Yale Essay Prize-ийн дэргэдэх Дэлхийн элчин сайдын хөтөлбөр нь сурлагаа дээшлүүлэхийг хүсэгч ахлах ангийн сурагчдад зориулсан сонгон шалгаруулалттай үүрэг юм. Бүс нутгийн элчин, үндэсний элчин эсвэл Global Growth Fellow болж, гэрчилгээ, хүлээн зөвшөөрөлт, мөнгөн шагнал авч, манлайллын туршлага хуримтлуулна. Өргөдөл бүрийг тус тусад нь хянах бөгөөд бүгд сонгогдохгүй.`,
+    links: [{ label: "Apply (Yale EP ambassadors)", href: "https://highschoolessaycomp.org/ambassadors" }],
+    contactNote: "No deadline was announced.",
   },
 ];
