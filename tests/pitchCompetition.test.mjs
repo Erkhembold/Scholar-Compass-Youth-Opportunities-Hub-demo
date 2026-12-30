@@ -75,15 +75,15 @@ import {
 } from "../src/utils/pitchCompetition.js";
 import { readFileSync } from "node:fs";
 
-test("winter 26 deadline is Jan 7 2027 23:59 UBT and drives open/closed", () => {
-  assert.equal(COMPETITION_DEADLINE_ISO, "2027-01-07T23:59:00+08:00");
-  assert.equal(new Date(COMPETITION_DEADLINE_ISO).toISOString(), "2027-01-07T15:59:00.000Z");
+test("winter 26 deadline is Jan 17 2027 23:59 UBT and drives open/closed", () => {
+  assert.equal(COMPETITION_DEADLINE_ISO, "2027-01-17T23:59:00+08:00");
+  assert.equal(new Date(COMPETITION_DEADLINE_ISO).toISOString(), "2027-01-17T15:59:00.000Z");
   const d = COMPETITION_DEADLINE_ISO;
-  assert.equal(deadlineStatus(d, Date.parse("2027-01-07T23:58:59+08:00")), "open");
-  assert.equal(deadlineStatus(d, Date.parse("2027-01-07T23:59:00+08:00")), "closed");
-  assert.equal(deadlineStatus(d, Date.parse("2027-01-08T00:00:00+08:00")), "closed");
+  assert.equal(deadlineStatus(d, Date.parse("2027-01-17T23:58:59+08:00")), "open");
+  assert.equal(deadlineStatus(d, Date.parse("2027-01-17T23:59:00+08:00")), "closed");
+  assert.equal(deadlineStatus(d, Date.parse("2027-01-18T00:00:00+08:00")), "closed");
   const p = countdownParts(d, Date.parse("2026-12-28T23:59:00+08:00"));
-  assert.deepEqual(p, { days: 10, hours: 0, minutes: 0, seconds: 0 });
+  assert.deepEqual(p, { days: 20, hours: 0, minutes: 0, seconds: 0 });
   assert.equal(TERMS_VERSION, "winter-26-v1");
 });
 
@@ -103,7 +103,7 @@ test("logic check errors are friendly and the migration keeps the existing gates
   assert.match(friendlyError("logic_check_too_long"), /30 words/);
   assert.match(friendlyError('column "logic_check" does not exist'), /try again/i);
   const sql = readFileSync(new URL("../supabase/winter_pitch_logic_check.sql", import.meta.url), "utf8");
-  assert.match(sql, /2027-01-07 23:59:00\+08/);
+  assert.match(sql, /2027-01-17 23:59:00\+08/);
   const code = sql.split("\n").filter((l) => !l.trim().startsWith("--")).join("\n");
   assert.doesNotMatch(code, /drop (policy|table)|unique|review_flags|terms_version/i);
   assert.match(sql, /> 30/);

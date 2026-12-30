@@ -11,10 +11,10 @@ export const MAX_LOGIC_WORDS = 30;
 export const MAX_LOGIC_CHARS = 400;
 
 // The real deadline lives in the database (competition_settings.deadline) and
-// is enforced there. This is the same instant (Jan 7, 2027, 23:59 Ulaanbaatar
+// is enforced there. This is the same instant (Jan 17, 2027, 23:59 Ulaanbaatar
 // time); it only backs up the countdown if the settings request fails, and it
 // is the value the SQL files set.
-export const COMPETITION_DEADLINE_ISO = "2027-01-07T23:59:00+08:00";
+export const COMPETITION_DEADLINE_ISO = "2027-01-17T23:59:00+08:00";
 
 export const COMPETITION_TITLE = "ScholarCompass Winter \u201926 100-Word Pitch Competition";
 
