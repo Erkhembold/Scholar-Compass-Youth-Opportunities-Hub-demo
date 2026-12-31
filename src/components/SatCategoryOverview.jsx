@@ -2,6 +2,7 @@ import { SAT_CATEGORIES, SAT_QUESTIONS } from "../data/satQuestions.js";
 import { useSatProgress } from "../hooks/useSatProgress.js";
 import { satPracticeHref, satBeginnerGuideHref, satChallengeHref } from "../router.js";
 import { IconBook, IconBolt } from "./icons.jsx";
+import SatMockTests from "./SatMockTests.jsx";
 
 export default function SatCategoryOverview() {
   const { masteredCount, isSignedIn } = useSatProgress();
@@ -89,6 +90,8 @@ export default function SatCategoryOverview() {
               );
             })}
           </ul>
+
+          <SatMockTests subject="rw" />
         </div>
       </div>
     </section>

@@ -1271,3 +1271,10 @@ Appended to `data/opportunities.js`: (1) **The Worldwide Readers Book Club 2027 
 ## Deadline extended (Dec 28, 2026)
 - Pitch competition deadline moved from Dec 28 2026 23:59 UBT to Jan 7 2027, then extended again to **Jan 17 2027 23:59 UBT** (2027-01-17 15:59 UTC). Applied directly to production `competition_settings.deadline`; the countdown and the `competition_submissions_guard` trigger both read it, so it is live without a redeploy.
 - Code fallback constant, `supabase/winter_pitch_logic_check.sql` and tests updated to match. The unrelated MIT D-Lab listing in `opportunities.js` still ends Dec 28 on purpose.
+
+## SAT mock tests (Dec 31, 2026)
+- New "Mock tests" block at the end of both the SAT English and SAT Math boxes (`src/components/SatMockTests.jsx`, rendered from `SatCategoryOverview.jsx` / `SatMathOverview.jsx`).
+- English: Reading & Writing Mock Tests 2 and 3 are playable at `#/sat/mock/rw-2` and `#/sat/mock/rw-3` (`src/pages/SatMockTestPage.jsx`, data in `src/data/sat/rw_test2.json` / `rw_test3.json`). Two timed 32-minute modules of 27 questions, question navigator + flagging, auto-submit on timeout, results by module and domain, full answer review with explanations. Best score is kept in localStorage only (nothing is written to Supabase).
+- Not adaptive: Module 2 is fixed, and the result is raw correct answers, not a scaled 200-800 score.
+- Test list lives in `src/data/satMockTests.js`. Reading & Writing Test 1 and both Math tests are `comingSoon` placeholders; to publish one, add its JSON (same schema) and give it a `load`.
+- `tests/satMockTests.test.mjs` validates the data files. A jsdom walkthrough of the full flow was run locally (not committed).

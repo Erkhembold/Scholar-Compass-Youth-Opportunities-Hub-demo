@@ -32,6 +32,7 @@ import IeltsPracticePage from "./pages/IeltsPracticePage.jsx";
 import IeltsExercisesPage from "./pages/IeltsExercisesPage.jsx";
 import IeltsChallengePage from "./pages/IeltsChallengePage.jsx";
 import SatPracticePage from "./pages/SatPracticePage.jsx";
+import SatMockTestPage from "./pages/SatMockTestPage.jsx";
 import SatChallengePage from "./pages/SatChallengePage.jsx";
 import SatBeginnerGuidePage from "./pages/SatBeginnerGuidePage.jsx";
 import IeltsBeginnerGuidePage from "./pages/IeltsBeginnerGuidePage.jsx";
@@ -133,6 +134,8 @@ export default function App() {
     page = <IeltsChallengePage matchId={route.matchId} />;
   } else if (route.name === "sat-practice") {
     page = <SatPracticePage categoryId={route.categoryId} />;
+  } else if (route.name === "sat-mock") {
+    page = <SatMockTestPage id={route.id} />;
   } else if (route.name === "sat-challenge") {
     page = <SatChallengePage matchId={route.matchId} />;
   } else if (route.name === "sat-math-exercises") {

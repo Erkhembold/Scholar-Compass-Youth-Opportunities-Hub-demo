@@ -3,6 +3,7 @@ import { useProgressData } from "../hooks/useProgressData.js";
 import { useAuth } from "../context/AuthContext.jsx";
 import { satMathExercisesHref, satMathChallengeHref } from "../router.js";
 import { IconSigma, IconCalculator } from "./icons.jsx";
+import SatMockTests from "./SatMockTests.jsx";
 
 // SAT Math's own overview card — deliberately separate from
 // SatCategoryOverview (SAT English), not nested inside it. Mirrors its
@@ -98,6 +99,8 @@ export default function SatMathOverview() {
               </ul>
             </>
           )}
+
+          <SatMockTests subject="math" />
         </div>
       </div>
     </section>

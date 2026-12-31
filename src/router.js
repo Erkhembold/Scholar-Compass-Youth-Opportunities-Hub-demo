@@ -51,6 +51,9 @@ function parseHash(hash) {
   if (parts[0] === "profile") {
     return { name: "profile" };
   }
+  if (parts[0] === "sat" && parts[1] === "mock" && parts[2]) {
+    return { name: "sat-mock", id: decodeURIComponent(parts[2]) };
+  }
   if (parts[0] === "sat" && parts[1] === "math" && parts[2] === "challenge" && parts[3]) {
     return { name: "sat-math-challenge", matchId: decodeURIComponent(parts[3]) };
   }
@@ -208,6 +211,10 @@ export function ieltsExercisesHref(skill) {
 
 export function satPracticeHref(categoryId) {
   return `#/sat/practice/${encodeURIComponent(categoryId)}`;
+}
+
+export function satMockHref(id) {
+  return `#/sat/mock/${encodeURIComponent(id)}`;
 }
 
 export function satChallengeHref() {
